@@ -43,7 +43,7 @@ Tabel di bawah mengumpulkan semua ayam yang disebut pada dataset starter — bai
 ## Catatan Penting
 
 - Skill yang tertulis di atas adalah **skill native** milik ayam tersebut. Ingat, skill bisa dipindahkan ke ayam lain lewat **Fusion**, jadi aslinya bisa melahirkan kombinasi tak terbatas!
-- Beberapa ayam populer di meta justru tidak masuk daftar telur, contohnya **Reaper Rooster** — dia muncul sebagai bahan build fusion terbaik di [Tier List Skill](/docs/tier-list/skill-tier-list).
+- Beberapa ayam populer di meta justru tidak masuk daftar telur, contohnya **Reaper Rooster** — dia muncul sebagai bahan build fusion terbaik di [Tier List Interaktif](/docs/tier-list).
 - Baris dengan status **"Belum diketahui"** artinya dataset starter belum mencatat cara mendapatkannya, bukan berarti tidak bisa didapat.
 
 Punya informasi tambahan? Silakan lengkapi tabel ini dan hapus disclaimer di atas setelah datanya ternormalisasi.

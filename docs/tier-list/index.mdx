@@ -1,0 +1,43 @@
+---
+title: Tier List
+description: Tier list skill Grow A Chicken Fighter versi interaktif dengan pencarian instan dan penanda build meta.
+sidebar_position: 1
+---
+
+import TierList from '@site/src/components/TierList';
+import dataset from '@site/src/data/starter-dataset.json';
+
+# Tier List 🏆
+
+Ini halaman utama kategori Tier List — halamannya interaktif, coba ketik nama skill di kolom pencarian di bawah!
+
+:::caution
+
+Halaman ini masih berdasarkan **dataset starter yang belum lengkap dan belum diverifikasi**. Estimasi tier dapat berubah sewaktu-waktu begitu game di-update atau metanya bergeser.
+
+:::
+
+Skill yang dipakai di build meta saat ini ditandai dengan badge **🔥 Meta Build**.
+
+{/* Data mentah dari starter-dataset.json ditransformasi jadi format komponen TierList */}
+export const tierOrder = ['S', 'A', 'B', 'C', 'D'];
+
+export const items = dataset.skill_contoh.map((skill) => ({
+  // Ambil huruf tier pertama saja: 'S' -> 'S', 'A (kuat di awal, ...)' -> 'A'
+  tier: skill.tier_estimasi.charAt(0),
+  name: skill.nama,
+  description: skill.efek,
+  highlight: dataset.build_meta_contoh.some((build) =>
+    build.kombinasi.includes(skill.nama),
+  ),
+}));
+
+<TierList items={items} tierOrder={tierOrder} />
+
+## Cara Membaca Halaman Ini
+
+- Kartu dikelompokkan per tier mengikuti urutan dari kuat ke lemah.
+- Kotak pencarian hanya mencocokkan **nama skill** (tidak sensitif huruf besar/kecil).
+- Ingin tahu dari mana tiap skill berasal? Lihat [Daftar Ayam](/docs/karakter/daftar-ayam-contoh) untuk sumber native masing-masing skill.
+
+*Estimasi tier akan diperbarui seiring berkembangnya dataset.*

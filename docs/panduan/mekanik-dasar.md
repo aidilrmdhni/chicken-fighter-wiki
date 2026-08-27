@@ -28,7 +28,7 @@ Setelah telur menetas, tugas mu adalah **mengumpulkan sebanyak mungkin ayam** de
 
 Satu info emas dari developer community: **skill itu tidak terkurung di satu ayam!** Kamu bisa memindahkan skill dari satu ayam ke ayam lain melalui proses **Fusion** yang dibahas di bagian bawah halaman ini.
 
-Ingin tahu skill mana yang paling dicari? Cek [Tier List Skill](/docs/tier-list/skill-tier-list).
+Ingin tahu skill mana yang paling dicari? Cek [Tier List Interaktif](/docs/tier-list) — bisa dicari langsung sesuai namanya!
 
 ## Kirim ke Pit 💰
 
