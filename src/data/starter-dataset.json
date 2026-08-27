@@ -1,0 +1,26 @@
+{
+  "mekanik": {
+    "loop_utama": "Hatch telur -> kumpulkan ayam -> kirim ke Pit untuk uang -> naik Tower lawan boss -> Fuse dua ayam jadi mutasi -> Rebirth untuk percepat progres",
+    "catatan": "Skill ayam bisa dipindahkan ke ayam lain lewat proses Fusion"
+  },
+  "telur_contoh": [
+    { "nama": "Nest Egg", "tipe": "starter", "menetaskan": ["Cosmo Chicken", "Farmer Chicken", "Viking Chicken"] },
+    { "nama": "Scratch Egg", "tipe": "early-mid", "menetaskan": ["Bow Chick", "NPC Chick", "Pizza Rooster", "Taser Hen", "Sergeant Hen", "Slugger Hen", "Crest Rooster"] },
+    { "nama": "Thunder Egg", "tipe": "mid", "sumber": "Sergeant Hen (100%)", "menetaskan": ["Astro Chick (~11%)", "Commando Rooster"] },
+    { "nama": "Void Egg", "tipe": "endgame", "sumber": "Astro Chick (~70%)", "menetaskan": ["Void Rooster", "Nebula Hen (Cosmic)"] },
+    { "nama": "Royal Egg", "tipe": "rare", "menetaskan": ["Radiant Fenghuang (~1%)", "Founder Rooster"] },
+    { "nama": "Blazing Egg", "tipe": "event-only", "catatan": "hanya dari event Hot Egg", "menetaskan": ["404 Chick (~8%)"] },
+    { "nama": "Ordnance Egg", "tipe": "mid-rare", "sumber": "Commando Rooster / Ronin Hen", "menetaskan": ["Bulwark Knight (Mythic ~3%)", "Founder Rooster"] }
+  ],
+  "skill_contoh": [
+    { "nama": "Cycle of Ash", "asal_native": "Radiant Fenghuang", "efek": "heal diri + damage ke musuh", "tier_estimasi": "S" },
+    { "nama": "Titan Mode", "asal_native": "Founder Rooster", "efek": "sementara jadi titan (lebih besar & kuat)", "tier_estimasi": "S" },
+    { "nama": "Voodoo", "asal_native": "Doll Hen", "efek": "pantulkan damage ke penyerang", "tier_estimasi": "S" },
+    { "nama": "Za Warudo", "asal_native": "Baron Cluck / Golden Goose", "efek": "freeze musuh + burst damage", "tier_estimasi": "A (kuat di awal, kalah di endgame)" },
+    { "nama": "Split Image", "asal_native": "Twin Rooster", "efek": "summon salinan diri sendiri", "tier_estimasi": "A" }
+  ],
+  "build_meta_contoh": [
+    { "kombinasi": "Reaper Rooster + skill Voodoo", "catatan": "salah satu build fusion terkuat saat ini" },
+    { "kombinasi": "404 Chick + skill Cycle of Ash (via fusion transfer)", "catatan": "build kuat lainnya" }
+  ]
+}
