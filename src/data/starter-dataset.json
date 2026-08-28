@@ -10,14 +10,29 @@
     { "nama": "Void Egg", "tipe": "endgame", "sumber": "Astro Chick (~70%)", "menetaskan": ["Void Rooster", "Nebula Hen (Cosmic)"] },
     { "nama": "Royal Egg", "tipe": "rare", "menetaskan": ["Radiant Fenghuang (~1%)", "Founder Rooster"] },
     { "nama": "Blazing Egg", "tipe": "event-only", "catatan": "hanya dari event Hot Egg", "menetaskan": ["404 Chick (~8%)"] },
-    { "nama": "Ordnance Egg", "tipe": "mid-rare", "sumber": "Commando Rooster / Ronin Hen", "menetaskan": ["Bulwark Knight (Mythic ~3%)", "Founder Rooster"] }
+    { "nama": "Ordnance Egg", "tipe": "mid-rare", "sumber": "Commando Rooster / Ronin Hen", "menetaskan": ["Bulwark Knight (Mythic ~3%)", "Founder Rooster"] },
+    { "nama": "Arena Egg", "tipe": "starter-alt", "confidence": "cross_source", "menetaskan": ["Creepy Clown (~11%)", "Zombie Chick (~23%)"] },
+    { "nama": "Haunt Egg", "tipe": "mid", "sumber": "Creepy Clown (~75%) / Zombie Chick (100%)", "confidence": "cross_source", "menetaskan": ["Reaper Rooster (Cosmic, <1%)"] },
+    { "nama": "Colossus Egg", "tipe": "endgame", "sumber": "Founder Rooster (~25%) - satu-satunya cara dapat telur ini", "confidence": "cross_source", "menetaskan": ["Storm Colossus (Secret, ~1%)"] },
+    { "nama": "Fortune Egg", "tipe": "tidak_pasti", "confidence": "conflict", "catatan_konflik": "Sumber berbeda-beda: ada yang bilang starting egg terpisah, ada yang bilang didapat dari Founder Rooster, ada yang menyebutnya 'Diner Egg'. Perlu verifikasi manual.", "menetaskan": ["Golden Goose (Secret, ~1%)"] }
+  ],
+  "ayam_tambahan": [
+    { "nama": "Cosmo Brat", "didapat_dari": "Nest Egg (~10%)", "bertelur": "Scratch Egg (100%)", "confidence": "cross_source" },
+    { "nama": "NPC Chick", "didapat_dari": "Nest Egg (~12%)", "catatan_konflik": "sumber lain sebut dari Scratch Egg, bukan Nest Egg", "bertelur": "Cursed Egg (~80%)", "confidence": "conflict" },
+    { "nama": "Stone Face Chicken", "didapat_dari": "Nest Egg (~19%)", "bertelur": "Cursed Egg (100%)", "confidence": "cross_source" },
+    { "nama": "Creepy Clown", "didapat_dari": "Arena Egg (~11%)", "bertelur": "Haunt Egg (~75%)", "confidence": "cross_source" },
+    { "nama": "Zombie Chick", "didapat_dari": "Arena Egg (~23%)", "bertelur": "Haunt Egg (100%)", "confidence": "cross_source" },
+    { "nama": "Reaper Rooster", "didapat_dari": "Haunt Egg (Cosmic, <1%)", "skill": "Voodoo", "catatan_konflik": "dataset lama mencatat Voodoo berasal dari Doll Hen, bukan Reaper Rooster — perlu verifikasi mana yang benar", "confidence": "conflict" },
+    { "nama": "Storm Colossus", "didapat_dari": "Colossus Egg (Secret, ~1%)", "skill": "Storm Call", "confidence": "cross_source", "tier_estimasi": "S" },
+    { "nama": "Golden Goose", "didapat_dari": "Fortune Egg (Secret, ~1%)", "catatan": "unit yang sama dengan event boss di area tengah", "confidence": "single_source" }
   ],
   "skill_contoh": [
     { "nama": "Cycle of Ash", "asal_native": "Radiant Fenghuang", "efek": "heal diri + damage ke musuh", "tier_estimasi": "S" },
     { "nama": "Titan Mode", "asal_native": "Founder Rooster", "efek": "sementara jadi titan (lebih besar & kuat)", "tier_estimasi": "S" },
     { "nama": "Voodoo", "asal_native": "Doll Hen", "efek": "pantulkan damage ke penyerang", "tier_estimasi": "S" },
     { "nama": "Za Warudo", "asal_native": "Baron Cluck / Golden Goose", "efek": "freeze musuh + burst damage", "tier_estimasi": "A (kuat di awal, kalah di endgame)" },
-    { "nama": "Split Image", "asal_native": "Twin Rooster", "efek": "summon salinan diri sendiri", "tier_estimasi": "A" }
+    { "nama": "Split Image", "asal_native": "Twin Rooster", "efek": "summon salinan diri sendiri", "tier_estimasi": "A" },
+    { "nama": "Storm Call", "asal_native": "Storm Colossus", "efek": "chain lightning AOE yang membersihkan seluruh arena", "tier_estimasi": "S", "confidence": "cross_source" }
   ],
   "build_meta_contoh": [
     { "kombinasi": "Reaper Rooster + skill Voodoo", "catatan": "salah satu build fusion terkuat saat ini" },
