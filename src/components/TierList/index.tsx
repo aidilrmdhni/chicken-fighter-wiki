@@ -63,16 +63,32 @@ export default function TierList({
 
   return (
     <section className={styles.wrapper}>
-      <input
-        type="search"
-        className={styles.searchInput}
-        placeholder="🔎 Cari nama…"
-        value={query}
-        onChange={(event) => setQuery(event.target.value)}
-        aria-label="Cari item dalam tier list"
-      />
+      {/* Kolom pencarian hanya perlu tampil jika ada item untuk dicari. */}
+      {items.length > 0 && (
+        <input
+          type="search"
+          className={styles.searchInput}
+          placeholder="🔎 Cari nama…"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          aria-label="Cari item dalam tier list"
+        />
+      )}
 
-      {filtered.length === 0 ? (
+      {items.length === 0 ? (
+        // Array items memang kosong dari awal — bukan hasil filter pencarian.
+        <div className={styles.emptyState}>
+          <p className={styles.emptyEmoji} aria-hidden="true">
+            🥚
+          </p>
+          <p className={styles.emptyTitle}>Data masih kosong</p>
+          <p className={styles.emptyHint}>
+            Belum ada item yang bisa ditampilkan di tier list ini — nantikan
+            pembaruan berikutnya!
+          </p>
+        </div>
+      ) : filtered.length === 0 ? (
+        // Ada item, tapi hasil filter pencarian tidak menemukan apa pun.
         <div className={styles.emptyState}>
           <p className={styles.emptyEmoji} aria-hidden="true">
             🐔💨

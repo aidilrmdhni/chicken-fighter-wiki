@@ -53,7 +53,7 @@ Tabel di bawah mengumpulkan semua ayam yang disebut pada dataset starter — bai
 ## Catatan Penting
 
 - Skill yang tertulis di atas adalah **skill native** milik ayam tersebut. Ingat, skill bisa dipindahkan ke ayam lain lewat **Fusion**, jadi aslinya bisa melahirkan kombinasi tak terbatas!
-- Unit meta kini tercatat lengkap dengan sumbernya: **Reaper Rooster** (Haunt Egg), **Storm Colossus** (Colossus Egg), dan **Golden Goose** (Fortune Egg) — kombo build fusion terbaik mereka ada di [Tier List Interaktif](/docs/tier-list).
+- Unit meta kini tercatat lengkap dengan sumbernya: **Reaper Rooster** (Haunt Egg), **Storm Colossus** (Colossus Egg), dan **Golden Goose** (Fortune Egg) — kombo build fusion terbaik mereka ada di [Tier List Skill](/docs/tier-list/skill).
 - Baris dengan status **"Belum diketahui"** artinya dataset belum mencatat cara mendapatkannya, bukan berarti tidak bisa didapat.
 
 Punya informasi tambahan? Silakan lengkapi tabel ini dan hapus disclaimer di atas setelah datanya ternormalisasi.

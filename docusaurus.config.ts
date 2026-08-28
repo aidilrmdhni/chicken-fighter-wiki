@@ -74,7 +74,6 @@ const config: Config = {
       },
       items: [
         {to: '/docs/karakter', label: 'Karakter', position: 'left'},
-        {to: '/docs/item', label: 'Item', position: 'left'},
         {to: '/docs/tier-list', label: 'Tier List', position: 'left'},
         {to: '/docs/panduan', label: 'Panduan', position: 'left'},
         {
@@ -93,10 +92,6 @@ const config: Config = {
             {
               label: 'Karakter',
               to: '/docs/karakter',
-            },
-            {
-              label: 'Item',
-              to: '/docs/item',
             },
             {
               label: 'Tier List',
