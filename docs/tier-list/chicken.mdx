@@ -1,19 +1,48 @@
 ---
-title: Tier List Chicken
-description: Tier list chicken Grow A Chicken Fighter berdasarkan rarity — masih kosong karena menunggu hasil pengujian manual.
+title: Chicken Tier List
+description: Every chicken in Grow A Chicken Fighter ranked by rarity — from Common up to Secret — searchable and grouped per tier.
 sidebar_position: 2
 ---
 
 import TierList from '@site/src/components/TierList';
+import chickensData from '@site/src/data/chickens.json';
 
-# Tier List Chicken 🐔
+# Chicken Tier List 🐔
 
-:::info
+This list ranks every chicken by **rarity** — how hard it is to obtain — not by raw battle power. It is built directly from the community-verified dataset ({chickensData.length} chickens), the same one that powers the [Characters page](/docs/characters).
 
-Halaman ini **sengaja masih kosong**. Berbeda dengan [Tier List Skill](/docs/tier-list/skill) yang datanya bersumber dari dataset komunitas, peringkat power untuk chicken **tidak bisa diambil dari riset publik** — angka di deskripsi game belum tentu mencerminkan performa battle yang sebenarnya. Tier list ini akan diisi bertahap berdasarkan **pengalaman main langsung**, supaya peringkatnya jujur dan bisa dipertanggungjawabkan.
+This page is interactive — try typing a chicken's name in the search box below!
 
-:::
+{/* Raw data from chickens.json transformed into the TierList component format */}
+export const tierOrder = [
+  'Secret',
+  'Cosmic',
+  'Celestial',
+  'Divine',
+  'Mythic',
+  'Legendary',
+  'Epic',
+  'Rare',
+  'Uncommon',
+  'Common',
+];
 
-Sementara menunggu, kamu bisa melihat rarity tiap chicken (telur asal & persentase drop) di [Daftar Ayam](/docs/karakter/daftar-ayam-contoh).
+export const items = chickensData.map((chicken) => ({
+  name: chicken.name,
+  tier: chicken.tier,
+  // Show the native skill (and its flavor text) as the card description.
+  description: chicken.skill
+    ? chicken.skillDesc
+      ? `${chicken.skill} — ${chicken.skillDesc}`
+      : chicken.skill
+    : 'No native skill recorded',
+}));
 
-<TierList items={[]} tierOrder={['S', 'A', 'B', 'C', 'D']} />
+<TierList items={items} tierOrder={tierOrder} />
+
+## How to Read This Page
+
+- Cards are grouped per rarity tier, from the hardest to obtain (**Secret**) down to the easiest (**Common**).
+- The line under each name is the chicken's **native skill**. Skills can be moved to other chickens through **Fusion** — see [Basic Mechanics](/docs/guides/mechanics-basics).
+- The search box only matches **chicken names** (case-insensitive).
+- Want drop rates, egg sources, and which eggs each chicken lays? Those are listed on the [Characters page](/docs/characters).

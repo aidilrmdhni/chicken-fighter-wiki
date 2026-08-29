@@ -1,0 +1,197 @@
+/* ====== Wrapper & Toolbar ====== */
+
+.wrapper {
+  margin-block: 1.5rem 2rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.searchInput {
+  flex: 1 1 16rem;
+  max-width: 26rem;
+  padding: 0.65rem 1rem;
+  font-size: 1rem;
+  color: inherit;
+  background: var(--ifm-background-color);
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 0.6rem;
+}
+
+.searchInput:focus-visible {
+  outline: none;
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 0.2rem var(--ifm-color-primary-dark);
+}
+
+.tierSelect {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.95rem;
+  color: inherit;
+  background: var(--ifm-background-color);
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 0.6rem;
+}
+
+.resultCount {
+  margin-bottom: 0.75rem !important;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+/* ====== Table ====== */
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.75rem;
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 0 !important;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.55rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  border: none;
+  box-shadow: none;
+}
+
+.table thead tr {
+  border-bottom: 2px solid var(--ifm-color-emphasis-400);
+  background: var(--ifm-color-emphasis-100);
+}
+
+.table th {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-card-background-color);
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.nameCell {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ====== Tier Badges ====== */
+
+.tierBadge {
+  display: inline-block;
+  padding: 0.12rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+.tierSecret {
+  background: linear-gradient(135deg, #7b1fa2, #1a1a1a);
+}
+
+.tierCosmic {
+  background: linear-gradient(135deg, #4527a0, #7c4dff);
+}
+
+.tierCelestial {
+  background: linear-gradient(135deg, #b8860b, #ffd54f);
+}
+
+.tierDivine {
+  background: linear-gradient(135deg, #ffd54f, #fff8e1);
+  color: #37271b;
+}
+
+.tierMythic {
+  background: linear-gradient(135deg, #c2185b, #f06292);
+}
+
+.tierLegendary {
+  background: linear-gradient(135deg, #e65100, #ffb300);
+}
+
+.tierEpic {
+  background: linear-gradient(135deg, #6a1b9a, #9c27b0);
+}
+
+.tierRare {
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+}
+
+.tierUncommon {
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+}
+
+.tierCommon {
+  background: #9e9e9e;
+}
+
+.tierFallback {
+  background: #78909c;
+}
+
+/* ====== Skill Cell ====== */
+
+.skillDesc {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* ====== Empty State ====== */
+
+.emptyState {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  border: 1px dashed var(--ifm-color-emphasis-400);
+  border-radius: 0.75rem;
+}
+
+.emptyEmoji {
+  margin-bottom: 0.25rem !important;
+  font-size: 2.2rem;
+}
+
+.emptyTitle {
+  margin-bottom: 0.25rem !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.emptyHint {
+  margin-bottom: 0 !important;
+  opacity: 0.75;
+}
+
+@media (max-width: 480px) {
+  .table th,
+  .table td {
+    padding: 0.45rem 0.6rem;
+  }
+
+  .nameCell {
+    white-space: normal;
+  }
+}

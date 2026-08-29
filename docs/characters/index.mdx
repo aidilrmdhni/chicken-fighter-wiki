@@ -1,0 +1,34 @@
+---
+title: Characters
+description: Searchable list of all 149 chickens in Grow A Chicken Fighter — rarity tier, where to find them, which eggs they lay, and their native skill.
+sidebar_position: 1
+---
+
+import ChickenTable from '@site/src/components/ChickenTable';
+import chickensData from '@site/src/data/chickens.json';
+
+# Characters 🐔
+
+Every fighter in **Grow A Chicken Fighter** is a chicken, and this page is the complete roster: **{chickensData.length} chickens** across ten rarity tiers, from Common all the way up to Secret. The table is built straight from the community-verified dataset, so it stays in sync with the [Chicken Tier List](/docs/tier-list/chicken) and the [Abilities database](/docs/abilities).
+
+What each column means:
+
+- **Name** — the chicken's display name.
+- **Tier** — its rarity, from Common (easiest to obtain) to Secret (hardest).
+- **Found In** — where the chicken comes from, with drop rates where known. Most chickens hatch from eggs; a few come from special sources.
+- **Lays** — the egg the chicken periodically produces once you own it. Chaining these eggs is the backbone of egg farming — see [Basic Mechanics](/docs/guides/mechanics-basics).
+- **Skill** — the chicken's **native skill**, with its flavor description underneath in italics. Skills are not locked to one chicken: they can be moved to another chicken through **Fusion**.
+
+Use the search box to filter by name, skill, or egg, and the dropdown to focus on a single tier:
+
+<ChickenTable chickens={chickensData} />
+
+## Data Notes
+
+- This page is generated from `src/data/chickens.json` ({chickensData.length} entries, verified through community data collection). Entries are shown exactly as recorded — including a few unusual sources:
+  - **Kraken Chicken** lists **"Admin Abuse"** as its source — that is genuinely how it is obtained, not a data error.
+  - One unidentified entry is recorded as **"???"** with no source yet — it is kept visible on purpose until the community identifies it.
+- Earlier versions of this page flagged two data conflicts. Both are now resolved by the verified dataset:
+  - **NPC Chick** comes from the **Scratch Egg (12%)** and the **Cursed Egg (20%)** — not from the Nest Egg.
+  - **Voodoo** is the native skill of **Doll Hen**. **Reaper Rooster**'s native skill is **Soul Toll** — the old "Reaper Rooster + Voodoo" note referred to a fusion transfer, not a native pairing.
+- Percentages in **Found In** and **Lays** are community-measured drop rates and may shift with game updates.

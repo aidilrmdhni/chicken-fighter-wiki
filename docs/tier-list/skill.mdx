@@ -1,29 +1,29 @@
 ---
-title: Tier List Skill
-description: Tier list skill Grow A Chicken Fighter versi interaktif dengan pencarian instan dan penanda build meta.
+title: Skill Tier List
+description: Interactive skill tier list for Grow A Chicken Fighter with instant search and meta build markers.
 sidebar_position: 1
 ---
 
 import TierList from '@site/src/components/TierList';
 import dataset from '@site/src/data/starter-dataset.json';
 
-# Tier List Skill 🏆
+# Skill Tier List 🏆
 
-Halaman ini interaktif — coba ketik nama skill di kolom pencarian di bawah!
+This page is interactive — try typing a skill name in the search box below!
 
 :::caution
 
-Halaman ini masih berdasarkan **dataset starter yang belum lengkap dan belum diverifikasi**. Estimasi tier dapat berubah sewaktu-waktu begitu game di-update atau metanya bergeser.
+This page is still based on the **starter dataset, which is incomplete and unverified**. Tier estimates may change at any time as the game gets updated or the meta shifts.
 
 :::
 
-Skill yang dipakai di build meta saat ini ditandai dengan badge **🔥 Meta Build**.
+Skills used in today's meta builds are marked with the **🔥 Meta Build** badge.
 
-{/* Data mentah dari starter-dataset.json ditransformasi jadi format komponen TierList */}
+{/* Raw data from starter-dataset.json transformed into the TierList component format */}
 export const tierOrder = ['S', 'A', 'B', 'C', 'D'];
 
 export const items = dataset.skill_contoh.map((skill) => ({
-  // Ambil huruf tier pertama saja: 'S' -> 'S', 'A (kuat di awal, ...)' -> 'A'
+  // Take only the first tier letter: 'S' -> 'S', 'A (strong early, ...)' -> 'A'
   tier: skill.tier_estimasi.charAt(0),
   name: skill.nama,
   description: skill.efek,
@@ -34,10 +34,9 @@ export const items = dataset.skill_contoh.map((skill) => ({
 
 <TierList items={items} tierOrder={tierOrder} />
 
-## Cara Membaca Halaman Ini
+## How to Read This Page
 
-- Kartu dikelompokkan per tier mengikuti urutan dari kuat ke lemah.
-- Kotak pencarian hanya mencocokkan **nama skill** (tidak sensitif huruf besar/kecil).
-- Ingin tahu dari mana tiap skill berasal? Lihat [Daftar Ayam](/docs/karakter/daftar-ayam-contoh) untuk sumber native masing-masing skill.
-
-*Estimasi tier akan diperbarui seiring berkembangnya dataset.*
+- Cards are grouped per tier, ordered from strongest to weakest.
+- The search box only matches **skill names** (case-insensitive).
+- Want to know where each skill comes from? Check the [Characters page](/docs/characters) for each skill's native owner.
+- For the full ability database — exact total damage, cast time, and effects for every skill — see the [Abilities page](/docs/abilities).

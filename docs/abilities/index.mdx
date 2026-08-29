@@ -1,0 +1,31 @@
+---
+title: Abilities
+description: Searchable database of all 134 abilities in Grow A Chicken Fighter — total damage, cast time, type, and full effect breakdown for every skill.
+sidebar_position: 1
+---
+
+import AbilityTable from '@site/src/components/AbilityTable';
+import abilitiesData from '@site/src/data/abilities.json';
+
+# Abilities ⚔️
+
+Every chicken fights with a **native skill**, and this page is the complete database: **{abilitiesData.length} abilities** with community-measured numbers — total damage, cast time, and the full effect breakdown (hits, knockback, shields, reflects, and more).
+
+What each column means:
+
+- **Ability** — the skill's name.
+- **Chicken** — the chicken that owns the skill natively. Remember, any skill can be transferred to another chicken through **Fusion** — see [Basic Mechanics](/docs/guides/mechanics-basics).
+- **Type** — **Melee** abilities strike at close range; **Ranged** abilities attack from a distance.
+- **Total Damage** — the summed damage of all hits, as a percentage of ATK. For how those percentages actually convert into damage numbers, see [Mechanics & Formulas](/docs/guides/mechanics-formulas).
+- **Cast Time** — how long the animation takes to play out.
+- **Effects** — damage per hit, knockback / knockup values, and any special effects.
+
+Search by ability name, owner chicken, or effect keyword — or filter by type:
+
+<AbilityTable abilities={abilitiesData} />
+
+## Data Notes
+
+- This page is generated from `src/data/abilities.json` ({abilitiesData.length} entries, verified through community data collection).
+- **Voodoo** is the native skill of **Doll Hen** (250% total, reflects 120% of damage taken). **Reaper Rooster**'s native skill is **Soul Toll** — an earlier draft of this wiki mixed the two up.
+- **Beyblade** is recorded as belonging to **"Default Rival"** — that is the rival NPC's starter ability, kept as-is from the dataset rather than hidden.

@@ -1,0 +1,1074 @@
+[
+  {
+    "name": "Beyblade",
+    "chicken": "Default Rival",
+    "type": "Melee",
+    "totalDamage": "415%",
+    "castTime": "0.30s",
+    "effects": "55% per hit (5 hits, 275% total) and 140% final damage. Applies 10 knockback per hit, 42 knockback and 28 knockup on final hit."
+  },
+  {
+    "name": "Iaido",
+    "chicken": "Classic Rooster",
+    "type": "Melee",
+    "totalDamage": "280%",
+    "castTime": "0.40s + dash 0.16s",
+    "effects": "280% damage on cut. Applies 55 knockback and 30 knockup."
+  },
+  {
+    "name": "Abduction",
+    "chicken": "Farmer Rooster",
+    "type": "Melee",
+    "totalDamage": "310%",
+    "castTime": "0.50s",
+    "effects": "50% damage per zap (3 zaps, 150% total) and 160% drop damage. Lifts enemy up, applies 30 knockback and 40 knockdown on drop."
+  },
+  {
+    "name": "Mjolnir",
+    "chicken": "Viking Rooster",
+    "type": "Melee",
+    "totalDamage": "390%",
+    "castTime": "0.50s",
+    "effects": "130% damage per bolt (3 bolts, 390% total). Applies 30 knockback and 26 knockup per bolt."
+  },
+  {
+    "name": "Stormcall",
+    "chicken": "Storm Colossus",
+    "type": "Melee",
+    "totalDamage": "760%",
+    "castTime": "0.60s",
+    "effects": "135% damage per bolt (4 bolts, 540% total) and 220% final damage. Applies 36 knockback and 30 knockup per bolt and on final hit."
+  },
+  {
+    "name": "Titan Mode",
+    "chicken": "Founder Rooster / Talon Titan",
+    "type": "Melee",
+    "totalDamage": "680%",
+    "castTime": "0.50s",
+    "effects": "160% stomp damage, 220% swipe damage, 300% bite damage. Applies 46/30, 60/20, 70/40 knockback/knockup on stomp, swipe, bite."
+  },
+  {
+    "name": "Toro Bravo",
+    "chicken": "Bravo Rooster / Ironcluck",
+    "type": "Melee",
+    "totalDamage": "425%",
+    "castTime": "0.60s",
+    "effects": "55% damage per gore (5 gores, 275% total) and 150% final damage. Applies 44/34 knockback/knockup per gore, 72/56 on final hit."
+  },
+  {
+    "name": "Home Run",
+    "chicken": "Slugger Hen",
+    "type": "Melee",
+    "totalDamage": "45%",
+    "castTime": "0.50s",
+    "effects": "45% swing damage. Applies 95 knockback and 78 knockup."
+  },
+  {
+    "name": "Overdrive",
+    "chicken": "Blitz Rooster",
+    "type": "Melee",
+    "totalDamage": "384%",
+    "castTime": "0.45s",
+    "effects": "28% damage per pass (8 passes, 224% total) and 160% final damage. Applies 6 knockback per pass, 52 knockback and 30 knockup on final hit."
+  },
+  {
+    "name": "Venom Bite",
+    "chicken": "Viper Hen",
+    "type": "Melee",
+    "totalDamage": "275%",
+    "castTime": "0.45s",
+    "effects": "140% bite damage and 45% damage per tick (3 ticks, 135% total). Applies 18 knockback on bite."
+  },
+  {
+    "name": "Ribbon Whip",
+    "chicken": "Bow Chick",
+    "type": "Melee",
+    "totalDamage": "245%",
+    "castTime": "0.40s",
+    "effects": "55% damage per lash (2 lashes, 110% total) and 135% final damage. Applies 40 knockback and 22 knockup per lash."
+  },
+  {
+    "name": "Squeeze",
+    "chicken": "Plush Chick",
+    "type": "Melee",
+    "totalDamage": "85%",
+    "castTime": "0.35s",
+    "effects": "85% slam damage. Applies 46 knockback and 30 knockup."
+  },
+  {
+    "name": "Sprinkle Burst",
+    "chicken": "Cupcake Chick",
+    "type": "Melee",
+    "totalDamage": "50%",
+    "castTime": "0.25s",
+    "effects": "50% burst damage. Applies 18 knockback and 10 knockup."
+  },
+  {
+    "name": "Sharp Look",
+    "chicken": "Manicure Hen",
+    "type": "Melee",
+    "totalDamage": "186%",
+    "castTime": "0.28s",
+    "effects": "62% damage per slash (3 slashes, 186% total). Applies 4s bleed, 8 knockback and 4 knockup per slash."
+  },
+  {
+    "name": "Grand Jete",
+    "chicken": "Ballerina Hen",
+    "type": "Melee",
+    "totalDamage": "100%",
+    "castTime": "0.45s",
+    "effects": "100% land damage. Applies 52 knockback and 34 knockup."
+  },
+  {
+    "name": "Fin Rush",
+    "chicken": "Shark Chicken",
+    "type": "Melee",
+    "totalDamage": "150%",
+    "castTime": "0.40s",
+    "effects": "150% bite damage. Applies 44 knockback and 62 knockup."
+  },
+  {
+    "name": "Blade Rush",
+    "chicken": "Mantis Hen",
+    "type": "Melee",
+    "totalDamage": "250%",
+    "castTime": "0.35s",
+    "effects": "50% damage per cut (5 cuts, 250% total). Applies 6 knockback and 3 knockup per cut."
+  },
+  {
+    "name": "Top Rope",
+    "chicken": "Masked Luchador",
+    "type": "Melee",
+    "totalDamage": "110%",
+    "castTime": "0.50s",
+    "effects": "110% splash damage. Applies 36 knockback and 26 knockup."
+  },
+  {
+    "name": "Perfect Strike",
+    "chicken": "Strike Hen",
+    "type": "Melee",
+    "totalDamage": "88%",
+    "castTime": "0.45s",
+    "effects": "22% damage per tick (4 ticks, 88% total). Applies 26 knockback and 14 knockup per tick."
+  },
+  {
+    "name": "Bulwark",
+    "chicken": "Riot Hen",
+    "type": "Melee",
+    "totalDamage": "50%",
+    "castTime": "0.45s",
+    "effects": "50% slam damage. Grants 35% Max HP shield for 6s. Applies 48 knockback and 24 knockup."
+  },
+  {
+    "name": "Holy Ground",
+    "chicken": "Bulwark Knight",
+    "type": "Melee",
+    "totalDamage": "60% + ticks",
+    "castTime": "0.55s",
+    "effects": "60% plant damage, 22% tick damage. Creates a 7s zone. Applies 32 knockback and 18 knockup on plant."
+  },
+  {
+    "name": "Cat Nap",
+    "chicken": "Kitty Chick",
+    "type": "Melee",
+    "totalDamage": "80%",
+    "castTime": "0.30s",
+    "effects": "80% wake damage. Naps for 1.6s. Applies 34 knockback and 20 knockup on wake."
+  },
+  {
+    "name": "Team Spirit",
+    "chicken": "Cheer Chick",
+    "type": "Melee",
+    "totalDamage": "0%",
+    "castTime": "0.55s",
+    "effects": "No direct damage. Buffs allies' damage by 35% for 6s."
+  },
+  {
+    "name": "Static Cheeks",
+    "chicken": "Static Chick",
+    "type": "Melee",
+    "totalDamage": "55%",
+    "castTime": "0.35s",
+    "effects": "55% zap damage. Stuns enemies for 0.4s. Applies 22 knockback and 12 knockup."
+  },
+  {
+    "name": "Deep Freeze",
+    "chicken": "Frostbite Hen",
+    "type": "Melee",
+    "totalDamage": "265%",
+    "castTime": "0.45s",
+    "effects": "25% seal damage, 240% shatter damage. Freezes enemies for 1.1s. Applies 14 knockback and 52 knockback/30 knockup on shatter."
+  },
+  {
+    "name": "Lava Floor",
+    "chicken": "Magma Rooster",
+    "type": "Melee",
+    "totalDamage": "80% + ticks",
+    "castTime": "0.50s",
+    "effects": "80% burst damage, 26% tick damage. Creates a 6s zone. Applies 30 knockback and 18 knockup on burst."
+  },
+  {
+    "name": "Wave Break",
+    "chicken": "Tsunami Hen",
+    "type": "Melee",
+    "totalDamage": "80%",
+    "castTime": "0.45s",
+    "effects": "20% pull damage, 60% wave damage. Applies 40 knockback on pull, 78 knockback and 52 knockup on wave."
+  },
+  {
+    "name": "Fault Line",
+    "chicken": "Quake Rooster",
+    "type": "Melee",
+    "totalDamage": "200%",
+    "castTime": "0.50s",
+    "effects": "50% damage per segment (4 segments, 200% total). Applies 26 knockback and 34 knockup per segment."
+  },
+  {
+    "name": "Sound Barrier",
+    "chicken": "Thunderclap",
+    "type": "Melee",
+    "totalDamage": "190%",
+    "castTime": "0.40s",
+    "effects": "190% boom damage. Blinks 4 units, silences for 0.3s, stuns for 0.5s. Applies 56 knockback and 30 knockup."
+  },
+  {
+    "name": "Cyclone",
+    "chicken": "Twister Hen",
+    "type": "Melee",
+    "totalDamage": "330%",
+    "castTime": "0.55s",
+    "effects": "40% damage per turn (5 turns, 200% total) and 130% throw damage. Applies 30 pull knockback per turn, 70 knockback and 60 knockup on throw."
+  },
+  {
+    "name": "Gale Fan",
+    "chicken": "Tengu Rooster",
+    "type": "Melee",
+    "totalDamage": "40%",
+    "castTime": "0.40s",
+    "effects": "40% gust damage. Slows enemies by 30% for 3s. Applies 88 knockback and 14 knockup."
+  },
+  {
+    "name": "Split Image",
+    "chicken": "Twin Rooster",
+    "type": "Melee",
+    "totalDamage": "80%",
+    "castTime": "0.50s",
+    "effects": "80% split damage. Spawns a twin minion for 14s. Applies 36 knockback and 20 knockup."
+  },
+  {
+    "name": "Lucky Crow",
+    "chicken": "Rooster of Fortune",
+    "type": "Melee",
+    "totalDamage": "0%",
+    "castTime": "0.40s",
+    "effects": "No direct damage. Buffs damage by 30% and heals 10% Max HP for 7s."
+  },
+  {
+    "name": "Inflate",
+    "chicken": "Puffer Hen",
+    "type": "Melee",
+    "totalDamage": "55%",
+    "castTime": "0.40s",
+    "effects": "55% spike damage. Applies 72 knockback and 58 knockup."
+  },
+  {
+    "name": "Mimicry",
+    "chicken": "Chameleon Hen",
+    "type": "Melee",
+    "totalDamage": "212%",
+    "castTime": "0.55s",
+    "effects": "62% steal damage and 150% return damage. Steals buffs for 6s. Applies 42 knockback and 24 knockup on return."
+  },
+  {
+    "name": "Roll Out",
+    "chicken": "Bunker Hen",
+    "type": "Melee",
+    "totalDamage": "275%",
+    "castTime": "0.35s",
+    "effects": "55% damage per bump (5 bumps, 275% total). Grants 25% shield. Applies 34 knockback and 16 knockup per bump."
+  },
+  {
+    "name": "Live Wire",
+    "chicken": "Eel Hen",
+    "type": "Melee",
+    "totalDamage": "270%",
+    "castTime": "0.35s",
+    "effects": "30% damage per jolt (6 jolts, 180% total) and 90% release damage. Applies 40 knockback and 26 knockup on release."
+  },
+  {
+    "name": "Frenzy",
+    "chicken": "Beast Rooster",
+    "type": "Melee",
+    "totalDamage": "324%",
+    "castTime": "0.35s",
+    "effects": "36% damage per swipe (9 swipes, 324% total). Buffs damage by 25% and speed by 30% for 3.5s. Applies 8 knockback per swipe."
+  },
+  {
+    "name": "Belly Slam",
+    "chicken": "Sumo Rooster",
+    "type": "Melee",
+    "totalDamage": "110%",
+    "castTime": "0.45s",
+    "effects": "110% slam damage. Stuns for 0.35s. Applies 44 knockback and 20 knockup."
+  },
+  {
+    "name": "Counter",
+    "chicken": "Southpaw Hen",
+    "type": "Melee",
+    "totalDamage": "340%",
+    "castTime": "0.20s",
+    "effects": "120% riposte damage and 220% hook damage. Guards for 1.1s, grants 30% shield. Applies 54 knockback and 26 knockup on hook."
+  },
+  {
+    "name": "Grind",
+    "chicken": "Skater Chick",
+    "type": "Melee",
+    "totalDamage": "220%",
+    "castTime": "0.30s",
+    "effects": "30% damage per scrape (5 scrapes, 150% total) and 70% land damage. Applies 14/6 knockback/knockup per scrape, 36/22 on land."
+  },
+  {
+    "name": "Hole In One",
+    "chicken": "Caddie Rooster",
+    "type": "Melee",
+    "totalDamage": "50%",
+    "castTime": "0.55s",
+    "effects": "50% swing damage. Applies 92 knockback and 40 knockup."
+  },
+  {
+    "name": "Sway Step",
+    "chicken": "Capoeira Rooster",
+    "type": "Melee",
+    "totalDamage": "300%",
+    "castTime": "0.35s",
+    "effects": "75% damage per kick (4 kicks, 300% total). Dodges for 0.25s per kick. Applies 30 knockback and 16 knockup per kick."
+  },
+  {
+    "name": "Smoke Clone",
+    "chicken": "Shadow Ninja",
+    "type": "Melee",
+    "totalDamage": "260%",
+    "castTime": "0.30s",
+    "effects": "260% strike damage. Vanishes for 0.55s. Applies 48 knockback and 20 knockup."
+  },
+  {
+    "name": "Ten Cuts",
+    "chicken": "Ronin Hen",
+    "type": "Melee",
+    "totalDamage": "260%",
+    "castTime": "0.30s",
+    "effects": "26% damage per cut (10 cuts, 260% total). Applies 5 knockback per cut."
+  },
+  {
+    "name": "Rebirth",
+    "chicken": "Phoenix Hen",
+    "type": "Melee",
+    "totalDamage": "140%",
+    "castTime": "0.55s",
+    "effects": "140% pyre damage. Revives with 50% HP if killed within 8s, grants 0.9s invulnerability. Applies 44 knockback and 26 knockup."
+  },
+  {
+    "name": "Suit Up",
+    "chicken": "Mecha Rooster",
+    "type": "Melee",
+    "totalDamage": "450%",
+    "castTime": "0.55s",
+    "effects": "150% damage per slam (3 slams, 450% total). Scales size by 2x, grants 30% shield, buffs damage by 35% for 2.6s. Applies 50 knockback and 28 knockup per slam."
+  },
+  {
+    "name": "Turbo Boost",
+    "chicken": "Overclock Rooster",
+    "type": "Melee",
+    "totalDamage": "0%",
+    "castTime": "0.60s",
+    "effects": "No direct damage. Buffs allies' damage by 45%, speed by 40% for 7s, heals 15% Max HP."
+  },
+  {
+    "name": "Rot",
+    "chicken": "Zombie Chick",
+    "type": "Melee",
+    "totalDamage": "160%",
+    "castTime": "0.30s",
+    "effects": "40% damage per shed (4 sheds, 160% total). Heals 4% Max HP per pickup. Applies 14 knockback and 6 knockup per shed."
+  },
+  {
+    "name": "Rattle",
+    "chicken": "Bone Rooster",
+    "type": "Melee",
+    "totalDamage": "176%",
+    "castTime": "0.30s",
+    "effects": "44% damage per spin (4 spins, 176% total). Applies 22 knockback and 12 knockup per spin."
+  },
+  {
+    "name": "Phase",
+    "chicken": "Shadow Rooster",
+    "type": "Melee",
+    "totalDamage": "160%",
+    "castTime": "0.10s",
+    "effects": "160% return damage. Phases for 1.1s. Applies 44 knockback and 26 knockup on return."
+  },
+  {
+    "name": "Soul Toll",
+    "chicken": "Reaper Rooster",
+    "type": "Melee",
+    "totalDamage": "100% (or 400% execute)",
+    "castTime": "0.60s",
+    "effects": "100% base damage, 400% reap damage below 25% HP. Cuts 16% of target's carried resources. Applies 44 knockback and 22 knockup."
+  },
+  {
+    "name": "Delivery",
+    "chicken": "Pizza Rooster",
+    "type": "Melee",
+    "totalDamage": "110%",
+    "castTime": "0.30s",
+    "effects": "110% slam damage. Applies 40 knockback and 20 knockup."
+  },
+  {
+    "name": "Flambe",
+    "chicken": "Chef Rooster",
+    "type": "Melee",
+    "totalDamage": "70% + ticks",
+    "castTime": "0.35s",
+    "effects": "70% flare damage, 20% tick damage. Creates a 3.5s zone. Applies 20 knockback and 10 knockup on flare."
+  },
+  {
+    "name": "The Bucket",
+    "chicken": "Bucket Rooster",
+    "type": "Melee",
+    "totalDamage": "120%",
+    "castTime": "0.20s",
+    "effects": "120% hit damage. Hides for 0.6s, gains 35% speed for 3s. Applies 46 knockback and 24 knockup."
+  },
+  {
+    "name": "Not Food",
+    "chicken": "Nugget Chick",
+    "type": "Melee",
+    "totalDamage": "220%",
+    "castTime": "0.35s",
+    "effects": "55% damage per hit (4 hits, 220% total). Buffs own damage by 5% up to 55% for 6s. Applies 20 knockback and 10 knockup per hit."
+  },
+  {
+    "name": "Pipe Warp",
+    "chicken": "Plumber Hen",
+    "type": "Melee",
+    "totalDamage": "140%",
+    "castTime": "0.40s",
+    "effects": "140% upper damage. Blinks 3 units. Applies 28 knockback and 62 knockup."
+  },
+  {
+    "name": "Wet Floor",
+    "chicken": "Janitor Rooster",
+    "type": "Melee",
+    "totalDamage": "20% + ticks",
+    "castTime": "0.40s",
+    "effects": "20% slip damage, 8% tick damage. Creates an 8s zone, slows by 45% for 6s. Applies 24 knockback and 16 knockup on slip."
+  },
+  {
+    "name": "Metamorphosis",
+    "chicken": "Monarch Hen",
+    "type": "Melee",
+    "totalDamage": "140%",
+    "castTime": "0.20s",
+    "effects": "140% burst damage. Cocoons for 1.2s, buffs damage by 40% and speed by 25% for 5s, heals 20% Max HP. Applies 44 knockback and 26 knockup on burst."
+  },
+  {
+    "name": "Rainbow Trail",
+    "chicken": "Unicorn Hen",
+    "type": "Melee",
+    "totalDamage": "240%",
+    "castTime": "0.40s",
+    "effects": "60% damage per gore (4 gores, 240% total). Creates a 5s healing zone. Applies 34 knockback and 20 knockup per gore."
+  },
+  {
+    "name": "Moody",
+    "chicken": "Pastel Goth Hen",
+    "type": "Melee",
+    "totalDamage": "258%",
+    "castTime": "0.45s",
+    "effects": "190% spite damage, 68% debuff damage. 50% chance to heal 20% Max HP and buff 35% for 6s. Applies 50 knockback and 28 knockup on spite."
+  },
+  {
+    "name": "Facet",
+    "chicken": "Crystal Hen",
+    "type": "Melee",
+    "totalDamage": "320%",
+    "castTime": "0.25s",
+    "effects": "80% damage per shard (4 shards, 320% total). Heals 18% Max HP over duration. Applies 32 knockback and 18 knockup per shard."
+  },
+  {
+    "name": "Loop",
+    "chicken": "NPC Chick",
+    "type": "Melee",
+    "totalDamage": "224%",
+    "castTime": "0.30s",
+    "effects": "32% damage per rep (7 reps, 224% total). Applies 12 knockback and 4 knockup per rep."
+  },
+  {
+    "name": "Deadpan",
+    "chicken": "Stone Face",
+    "type": "Melee",
+    "totalDamage": "0%",
+    "castTime": "0s",
+    "effects": "No direct damage. Enters a 5s mode. Grants 45% shield, stuns attackers for 1.1s on hit."
+  },
+  {
+    "name": "Line Goes Up",
+    "chicken": "Stonks Hen",
+    "type": "Melee",
+    "totalDamage": "265%",
+    "castTime": "0.4s",
+    "effects": "35% floor damage, 230% peak damage. Applies 32 knockback and 18 knockup."
+  },
+  {
+    "name": "Bat of Shame",
+    "chicken": "Bonk Hen",
+    "type": "Melee",
+    "totalDamage": "30%",
+    "castTime": "0.35s",
+    "effects": "30% bonk damage. Stuns for 0.6s. Applies 44 knockback and 30 knockup."
+  },
+  {
+    "name": "Grindset",
+    "chicken": "Sigma Rooster",
+    "type": "Melee",
+    "totalDamage": "60% (or 260% alone)",
+    "castTime": "0.4s",
+    "effects": "60% base damage, scales up to 260% when alone. Applies 38 knockback and 20 knockup."
+  },
+  {
+    "name": "Denial",
+    "chicken": "This Is Fine",
+    "type": "Melee",
+    "totalDamage": "70% + ticks",
+    "castTime": "0.45s",
+    "effects": "70% ignite damage, 24% tick damage. Creates a 7s zone, grants 30% shield. Applies 30 knockback and 16 knockup on ignite."
+  },
+  {
+    "name": "Vent",
+    "chicken": "Impostor Chick",
+    "type": "Melee",
+    "totalDamage": "280%",
+    "castTime": "0.2s",
+    "effects": "280% stab damage. Vanishes for 1s, stuns for 0.5s. Applies 44 knockback and 22 knockup on stab."
+  },
+  {
+    "name": "Not Found",
+    "chicken": "404 Chick",
+    "type": "Melee",
+    "totalDamage": "160%",
+    "castTime": "0.2s",
+    "effects": "160% return damage. Vanishes for 1.2s spawning 2 copies, silences for 2.5s. Applies 46 knockback and 26 knockup on return."
+  },
+  {
+    "name": "Stun Baton",
+    "chicken": "Taser Hen",
+    "type": "Melee",
+    "totalDamage": "120%",
+    "castTime": "0.25s",
+    "effects": "120% strike damage. Stuns for 0.5s. Applies 40 knockback and 22 knockup."
+  },
+  {
+    "name": "Reassemble",
+    "chicken": "Nano Rooster",
+    "type": "Melee",
+    "totalDamage": "0%",
+    "castTime": "0.35s",
+    "effects": "No direct damage. Grants 22% shield for 3s and heals 7% Max HP per pulse (5 pulses)."
+  },
+  {
+    "name": "Turret",
+    "chicken": "Commando Rooster",
+    "type": "Ranged",
+    "totalDamage": "400%",
+    "castTime": "0.45s",
+    "effects": "40% damage per shot (10 shots, 400% total). Applies 8 knockback per shot."
+  },
+  {
+    "name": "Black Hole",
+    "chicken": "Cosmo Brat",
+    "type": "Ranged",
+    "totalDamage": "328%",
+    "castTime": "0.5s",
+    "effects": "18% damage per pull (6 pulls, 108% total) and 220% blast damage. Pulls enemies in 15 radius. Applies 42 knockback on pulls, 72/42 on blast."
+  },
+  {
+    "name": "Egg Missile",
+    "chicken": "Sergeant Hen",
+    "type": "Ranged",
+    "totalDamage": "240%",
+    "castTime": "0.45s",
+    "effects": "240% blast damage. Applies 60 knockback and 40 knockup."
+  },
+  {
+    "name": "Mjolnir",
+    "chicken": "Rumble Rooster",
+    "type": "Ranged",
+    "totalDamage": "100%",
+    "castTime": "0.5s",
+    "effects": "100% damage. Applies 18 knockback and 16 knockup."
+  },
+  {
+    "name": "Energy Wave",
+    "chicken": "Crest Rooster",
+    "type": "Ranged",
+    "totalDamage": "350%",
+    "castTime": "0.7s",
+    "effects": "35% damage per tick (6 ticks, 210% total) and 140% final damage. Applies 10 knockback per tick, 70 knockback and 20 knockup on final hit."
+  },
+  {
+    "name": "Za Warudo",
+    "chicken": "Baron Cluck / Golden Goose",
+    "type": "Ranged",
+    "totalDamage": "420%",
+    "castTime": "0.4s",
+    "effects": "30% damage per tick (10 ticks, 300% total) and 120% final damage. Stops time for 1.5s. Applies 75 knockback and 45 knockup on final hit."
+  },
+  {
+    "name": "Web Shot",
+    "chicken": "Spider Chicken",
+    "type": "Ranged",
+    "totalDamage": "330%",
+    "castTime": "0.4s",
+    "effects": "50% damage per hit (4 hits, 200% total) and 130% snap damage. Applies 34 knockback and 20 knockup on snap."
+  },
+  {
+    "name": "Bazooka",
+    "chicken": "Loco Rooster",
+    "type": "Ranged",
+    "totalDamage": "580%",
+    "castTime": "0.5s",
+    "effects": "90% damage per rocket (4 rockets, 360% total) and 220% final damage. Applies 34/22 knockback/knockup per rocket, 60/40 on final hit."
+  },
+  {
+    "name": "Pearl Shot",
+    "chicken": "Boba Hen",
+    "type": "Ranged",
+    "totalDamage": "136%",
+    "castTime": "0.3s",
+    "effects": "34% damage per pearl (4 pearls, 136% total). Applies 12 knockback and 6 knockup per pearl."
+  },
+  {
+    "name": "Cavitation Snap",
+    "chicken": "Snapper Rooster",
+    "type": "Ranged",
+    "totalDamage": "75%",
+    "castTime": "0.4s",
+    "effects": "75% pop damage. Applies 30 knockback and 18 knockup."
+  },
+  {
+    "name": "Swarm",
+    "chicken": "Hive Rooster",
+    "type": "Ranged",
+    "totalDamage": "45% per hit",
+    "castTime": "0.6s",
+    "effects": "45% sting damage per hit. Spawns 4 minions for 12s. Applies 20 knockback and 12 knockup."
+  },
+  {
+    "name": "Lockout",
+    "chicken": "Hacker Hen",
+    "type": "Ranged",
+    "totalDamage": "0%",
+    "castTime": "0.6s",
+    "effects": "No direct damage. Silences enemies for 3.5s."
+  },
+  {
+    "name": "Mud Mask",
+    "chicken": "Spa Hen",
+    "type": "Ranged",
+    "totalDamage": "102%",
+    "castTime": "0.35s",
+    "effects": "30% splat damage, 72% debuff damage. Applies 10 knockback on splat, debuffs and slows enemies for 5s."
+  },
+  {
+    "name": "Spotlight",
+    "chicken": "Glam Hen",
+    "type": "Ranged",
+    "totalDamage": "370%",
+    "castTime": "0.6s",
+    "effects": "70% damage per burn (3 burns, 210% total) and 160% final damage. Taunts enemies for 3.5s. Applies 26 knockback per burn, 34 knockup on final."
+  },
+  {
+    "name": "Grit Storm",
+    "chicken": "Sandstorm Rooster",
+    "type": "Ranged",
+    "totalDamage": "105%",
+    "castTime": "0.5s",
+    "effects": "35% grind damage, 70% debuff damage. Slows enemies by 35% for 5s. Applies 12 knockback on grind."
+  },
+  {
+    "name": "Northern Lights",
+    "chicken": "Aurora Hen",
+    "type": "Ranged",
+    "totalDamage": "68%",
+    "castTime": "0.6s",
+    "effects": "68% debuff damage. Heals allies for 10% Max HP, debuffs enemies for 5s."
+  },
+  {
+    "name": "Refraction",
+    "chicken": "Prism Rooster",
+    "type": "Ranged",
+    "totalDamage": "145%",
+    "castTime": "0.6s",
+    "effects": "85% beam damage and 60% step bonus damage. Applies 34 knockback and 40 knockup per beam on final."
+  },
+  {
+    "name": "Mine Field",
+    "chicken": "Sapper Hen",
+    "type": "Ranged",
+    "totalDamage": "85% per mine",
+    "castTime": "0.5s",
+    "effects": "85% mine damage per mine. Creates a 7s mine zone."
+  },
+  {
+    "name": "One Shot",
+    "chicken": "Sniper Rooster",
+    "type": "Ranged",
+    "totalDamage": "420%",
+    "castTime": "1.2s",
+    "effects": "420% damage in a single shot. Applies 62 knockback and 22 knockup."
+  },
+  {
+    "name": "Burn Line",
+    "chicken": "Flamer Rooster",
+    "type": "Ranged",
+    "totalDamage": "200% + ticks",
+    "castTime": "0.45s",
+    "effects": "50% damage per lick (4 licks, 200% total), 24% tick damage. Creates a 5s fire zone. Applies 22 knockback and 12 knockup per lick."
+  },
+  {
+    "name": "Stone Gaze",
+    "chicken": "Basilisk Rooster",
+    "type": "Ranged",
+    "totalDamage": "90%",
+    "castTime": "0.7s",
+    "effects": "90% gaze damage. Stuns enemies for 1s. Applies 8 knockback."
+  },
+  {
+    "name": "Cycle of Ash",
+    "chicken": "Radiant Fenghuang",
+    "type": "Ranged",
+    "totalDamage": "150% + ticks",
+    "castTime": "0.65s",
+    "effects": "150% burn damage. Heals 18% Max HP and 4% per tick, buffs damage by 30% for 6s. Creates a 6s zone. Applies 40 knockback and 24 knockup on burn."
+  },
+  {
+    "name": "Foxfire",
+    "chicken": "Nine-Tail Hen",
+    "type": "Ranged",
+    "totalDamage": "598%",
+    "castTime": "0.55s",
+    "effects": "42% damage per light (9 lights, 378% total) and 220% final damage. Applies 6 knockback per light, 54/34 on final."
+  },
+  {
+    "name": "Boiling Spray",
+    "chicken": "Bombardier Rooster",
+    "type": "Ranged",
+    "totalDamage": "186%",
+    "castTime": "0.4s",
+    "effects": "62% damage per burst (3 bursts, 186% total). Debuffs enemies for 4s. Applies 18 knockback and 8 knockup per burst."
+  },
+  {
+    "name": "Foul Cloud",
+    "chicken": "Reek Rooster",
+    "type": "Ranged",
+    "totalDamage": "22% + ticks",
+    "castTime": "0.35s",
+    "effects": "22% gas damage, 14% tick damage. Creates a 5s zone, debuffs and slows enemies for 5s. Applies 10 knockback on gas."
+  },
+  {
+    "name": "Bicycle Kick",
+    "chicken": "Winger Hen",
+    "type": "Ranged",
+    "totalDamage": "120%",
+    "castTime": "0.4s",
+    "effects": "120% kick damage. Applies 80 knockback and 46 knockup."
+  },
+  {
+    "name": "Slapshot",
+    "chicken": "Enforcer Rooster",
+    "type": "Ranged",
+    "totalDamage": "130%",
+    "castTime": "0.5s",
+    "effects": "130% shot damage. Applies 58 knockback and 16 knockup."
+  },
+  {
+    "name": "Wyrm Breath",
+    "chicken": "Cockatrice",
+    "type": "Ranged",
+    "totalDamage": "272%",
+    "castTime": "0.7s",
+    "effects": "42% damage per tick (6 ticks, 252% total) and 20% ember damage. Creates a 4s zone. Applies 10 knockback per tick."
+  },
+  {
+    "name": "Low Gravity",
+    "chicken": "Astro Chick",
+    "type": "Ranged",
+    "totalDamage": "25%",
+    "castTime": "0.5s",
+    "effects": "25% lift damage. Slows enemies by 40% for 4s. Applies 6 knockback and 72 knockup on lift."
+  },
+  {
+    "name": "Flare",
+    "chicken": "Solar Rooster",
+    "type": "Ranged",
+    "totalDamage": "95%",
+    "castTime": "0.45s",
+    "effects": "20% burst damage, 75% debuff damage. Stuns for 0.45s, debuffs for 4s. Applies 8 knockback."
+  },
+  {
+    "name": "Mind Ray",
+    "chicken": "Little Green Chick",
+    "type": "Ranged",
+    "totalDamage": "64%",
+    "castTime": "0.5s",
+    "effects": "16% damage per pull (4 pulls, 64% total). Taunts for 3s. Applies 36 knockback per pull."
+  },
+  {
+    "name": "Strike From Above",
+    "chicken": "Orbital Hen",
+    "type": "Ranged",
+    "totalDamage": "280%",
+    "castTime": "0.9s",
+    "effects": "280% strike damage. Applies 54 knockback and 32 knockup."
+  },
+  {
+    "name": "Collapse",
+    "chicken": "Singularity Hen",
+    "type": "Ranged",
+    "totalDamage": "272%",
+    "castTime": "0.5s",
+    "effects": "18% damage per pull (4 pulls, 72% total) and 200% blast damage. Applies 38 knockback per pull, 66/38 on blast."
+  },
+  {
+    "name": "Event Horizon",
+    "chicken": "Void Rooster",
+    "type": "Ranged",
+    "totalDamage": "72% + ticks",
+    "castTime": "0.6s",
+    "effects": "12% damage per tug (6 tugs, 72% total), 16% tick damage. Creates a 7s zone. Applies 44 knockback per tug."
+  },
+  {
+    "name": "Stardust",
+    "chicken": "Nebula Hen",
+    "type": "Ranged",
+    "totalDamage": "20% + ticks",
+    "castTime": "0.7s",
+    "effects": "20% dust damage, 12% tick damage. Creates a 7s zone. Slows by 45% and debuffs for 6s. Applies 6 knockback."
+  },
+  {
+    "name": "Recon Swarm",
+    "chicken": "Drone Hen",
+    "type": "Ranged",
+    "totalDamage": "224%",
+    "castTime": "0.45s",
+    "effects": "Each of 4 drones deals 5.6% damage per shot (10 shots per drone, 224% total if all fire). Spawns 4 drones over 0.8s that last 10s. Each drone shot applies 8 knockback."
+  },
+  {
+    "name": "Sweep Beam",
+    "chicken": "Laser Rooster",
+    "type": "Ranged",
+    "totalDamage": "425%",
+    "castTime": "0.5s",
+    "effects": "85% damage per step (5 steps, 425% total). Applies 30 knockback and 14 knockup per step."
+  },
+  {
+    "name": "Polarity",
+    "chicken": "Magnet Hen",
+    "type": "Ranged",
+    "totalDamage": "222%",
+    "castTime": "0.5s",
+    "effects": "14% damage per pull (3 pulls, 42% total) and 180% repel damage. Applies 48 knockback per pull, 84/34 on repel."
+  },
+  {
+    "name": "Lantern",
+    "chicken": "Jack Rooster",
+    "type": "Ranged",
+    "totalDamage": "150% + ticks",
+    "castTime": "0.35s",
+    "effects": "50% damage per spit (3 spits, 150% total), 18% tick damage. Creates a 4s zone. Applies 16 knockback and 8 knockup per spit."
+  },
+  {
+    "name": "Bandage Bind",
+    "chicken": "Wrapped Hen",
+    "type": "Ranged",
+    "totalDamage": "170%",
+    "castTime": "0.4s",
+    "effects": "34% damage per turn (5 turns, 170% total). Binds enemy for 1.4s."
+  },
+  {
+    "name": "Balloon Trap",
+    "chicken": "Creepy Clown",
+    "type": "Ranged",
+    "totalDamage": "150%",
+    "castTime": "0.45s",
+    "effects": "150% pop damage. Lifts enemy for 0.5s. Applies 44 knockback and 20 knockup on pop."
+  },
+  {
+    "name": "Possess",
+    "chicken": "Ghost Hen",
+    "type": "Ranged",
+    "totalDamage": "180%",
+    "castTime": "0.5s",
+    "effects": "180% exit damage. Possesses enemy for 3s, marks for 3.5s. Applies 40 knockback and 24 knockup on exit."
+  },
+  {
+    "name": "Voodoo",
+    "chicken": "Doll Hen",
+    "type": "Ranged",
+    "totalDamage": "250%",
+    "castTime": "0.4s",
+    "effects": "50% damage per pin (5 pins, 250% total). Reflects 120% of damage taken back to the linked enemy, grants a 30% Max HP shield. Applies 6 knockback per pin."
+  },
+  {
+    "name": "Wasabi Bomb",
+    "chicken": "Sushi Hen",
+    "type": "Ranged",
+    "totalDamage": "116%",
+    "castTime": "0.35s",
+    "effects": "40% bomb damage, 76% debuff damage. Slows by 28% and debuffs for 4s. Applies 14 knockback and 8 knockup on bomb."
+  },
+  {
+    "name": "Drop the Beat",
+    "chicken": "DJ Rooster",
+    "type": "Ranged",
+    "totalDamage": "302%",
+    "castTime": "0.5s",
+    "effects": "22% damage per beat (6 beats, 132% total) and 170% drop damage. Stuns for 0.4s. Applies 30 knockback per beat, 60/34 on drop."
+  },
+  {
+    "name": "Espresso Shot",
+    "chicken": "Barista Hen",
+    "type": "Ranged",
+    "totalDamage": "130%",
+    "castTime": "0.45s",
+    "effects": "130% scald damage. Heals allies 14% Max HP, buffs damage by 35% and speed by 25% for 6s. Applies 26 knockback and 14 knockup on scald."
+  },
+  {
+    "name": "Invisible Wall",
+    "chicken": "Mime Hen",
+    "type": "Ranged",
+    "totalDamage": "150%",
+    "castTime": "0.5s",
+    "effects": "50% damage per push (3 pushes, 150% total). Stuns for 0.35s. Applies 86 knockback and 20 knockup per push."
+  },
+  {
+    "name": "Charm",
+    "chicken": "Sweetheart Hen",
+    "type": "Ranged",
+    "totalDamage": "0%",
+    "castTime": "0.4s",
+    "effects": "No direct damage. Silences for 3s and taunts for 3s."
+  },
+  {
+    "name": "Pixie Dust",
+    "chicken": "Fairy Hen",
+    "type": "Ranged",
+    "totalDamage": "0%",
+    "castTime": "0.4s",
+    "effects": "No direct damage. Heals 8% Max HP per puff (4 puffs, 32% total). Buffs speed by 20% for 6s."
+  },
+  {
+    "name": "Siren Song",
+    "chicken": "Mermaid Hen",
+    "type": "Ranged",
+    "totalDamage": "56%",
+    "castTime": "0.5s",
+    "effects": "14% damage per verse (4 verses, 56% total). Taunts for 4s. Applies 22 knockback per verse."
+  },
+  {
+    "name": "Bad Brew",
+    "chicken": "Cauldron Hen",
+    "type": "Ranged",
+    "totalDamage": "50% + ticks",
+    "castTime": "0.45s",
+    "effects": "50% splash damage, 15% tick damage. Creates a 6s zone, debuffs by 32% for 6s. Applies 24 knockback and 12 knockup on splash."
+  },
+  {
+    "name": "Crowd Call",
+    "chicken": "Idol Hen",
+    "type": "Ranged",
+    "totalDamage": "0%",
+    "castTime": "0.55s",
+    "effects": "No direct damage. Spawns 6 fans for 12s, buffs own damage by 20% for 6s."
+  },
+  {
+    "name": "Star Sign",
+    "chicken": "Zodiac Hen",
+    "type": "Ranged",
+    "totalDamage": "260% + ticks",
+    "castTime": "0.55s",
+    "effects": "240% fire damage, 20% air damage, 20% tick damage. Slows by 40%, debuffs by 30%, stuns for 0.5s. Creates a 6s zone. Applies 54/30 and 20/60 knockback/knockup on fire and air."
+  },
+  {
+    "name": "Bait Track",
+    "chicken": "Karaoke Rooster",
+    "type": "Ranged",
+    "totalDamage": "75%",
+    "castTime": "0.45s",
+    "effects": "75% debuff damage. Slows enemies by 35%, debuffs by 25% for 6s. Buffs own speed by 25% and damage by 25%."
+  },
+  {
+    "name": "Overexposure",
+    "chicken": "Deep Fried Hen",
+    "type": "Ranged",
+    "totalDamage": "100%-550%",
+    "castTime": "0.45s",
+    "effects": "Damage ranges from 15% to 550%, with a 15% chance of a 550% jackpot hit. Applies 46 knockback and 26 knockup."
+  },
+  {
+    "name": "Smokescreen",
+    "chicken": "Agent Cluck",
+    "type": "Ranged",
+    "totalDamage": "465%",
+    "castTime": "0.4s",
+    "effects": "10% damage per pull (3 pulls, 30% total), 55% damage per shot (5 shots, 275% total), 160% final damage. Applies 38 knockback per pull, 6 knockback per shot, 40/24 on final."
+  },
+  {
+    "name": "Black Sun",
+    "chicken": "Eclipse Hen",
+    "type": "Ranged",
+    "totalDamage": "1040%",
+    "castTime": "0.48s",
+    "effects": "70% damage per tick (5 ticks, 350% total) and 690% burst damage. Dark sphere has 10-unit radius, applies 12 knockback and 6 knockup per tick. Final burst explodes in a 15-unit radius, applying 80 knockback and 60 knockup."
+  },
+  {
+    "name": "Abyssal Surge",
+    "chicken": "Kraken Chicken",
+    "type": "Ranged",
+    "totalDamage": "900%",
+    "castTime": "1.0s",
+    "effects": "70% damage per wave (3 waves, 210% total) and 690% burst damage. Creates a 13-unit dark water zone. The 3 waves pull enemies inward with 16 knockback each. Final burst applies 76 knockback and 54 knockup."
+  },
+  {
+    "name": "Reaction Ring",
+    "chicken": "Catalyst Hen",
+    "type": "Ranged",
+    "totalDamage": "920%",
+    "castTime": "0.54s",
+    "effects": "80% damage per pulse (4 pulses, 320% total) and 600% blast damage. Creates a 12-unit ring that shrinks by 0.18 per pulse. Applies 14 knockback per pulse, final blast applies 72 knockback and 46 knockup."
+  },
+  {
+    "name": "Heavenfall Choir",
+    "chicken": "Seraph Rooster",
+    "type": "Ranged",
+    "totalDamage": "640%",
+    "castTime": "0.6s",
+    "effects": "65% damage per beam (3 beams, 195% total) and 445% final beam damage. Rises 26 units into the air. The 3 beams strike in a 7-unit radius (14/8 knockback/knockup), final massive beam strikes an 11-unit radius (64/50 knockback/knockup)."
+  },
+  {
+    "name": "Ascendant Core",
+    "chicken": "Sovereign Rooster",
+    "type": "Ranged",
+    "totalDamage": "550%",
+    "castTime": "0.29s",
+    "effects": "55% damage per spark (3 sparks, 165% total) and 385% blast damage. Fastest-casting ultimate in the game. Sparks hit a 6-unit radius (8 knockback), final blast hits a 10-unit radius (66/44 knockback/knockup)."
+  },
+  {
+    "name": "False Future",
+    "chicken": "Oracle Chick",
+    "type": "Ranged",
+    "totalDamage": "400%",
+    "castTime": "0.3s",
+    "effects": "400% strike damage. Creates 2 fake markers lasting 0.25s. After a 0.45s delay, the true strike hits an 8-unit radius, applying 72 knockback and 42 knockup."
+  }
+]

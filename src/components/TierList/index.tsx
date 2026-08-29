@@ -3,25 +3,25 @@ import {useState} from 'react';
 import type {ReactNode} from 'react';
 import styles from './styles.module.css';
 
-/** Satu entri pada tier list. */
+/** A single entry on a tier list. */
 export interface TierItem {
-  /** Nama ayam / skill / item — ditampilkan sebagai judul kartu. */
+  /** Chicken / skill / item name — shown as the card title. */
   name: string;
-  /** Label tier untuk pengelompokan, misal 'S', 'A', 'B'. */
+  /** Tier label used for grouping, e.g. 'S', 'A', 'B' or 'Secret', 'Cosmic'. */
   tier: string;
-  /** Deskripsi opsional yang ditampilkan di dalam kartu. */
+  /** Optional description rendered inside the card. */
   description?: string;
-  /** Tandai true jika item ini bagian dari build meta saat ini. */
+  /** Set to true if this item is part of the current meta build. */
   highlight?: boolean;
 }
 
 export interface TierListProps {
-  /** Daftar semua item yang akan ditampilkan. */
+  /** All items to display. */
   items: TierItem[];
   /**
-   * Urutan tier dari terkuat ke terlemah, misal ['S','A','B','C','D'].
-   * Item yang tier-nya tidak ada di daftar ini tetap dirender,
-   * dikelompokkan paling belakang memakai style netral.
+   * Tier order from strongest to weakest, e.g. ['S','A','B','C','D'].
+   * Items whose tier is not in this list are still rendered,
+   * grouped last with a neutral style.
    */
   tierOrder: string[];
 }
@@ -32,13 +32,13 @@ export default function TierList({
 }: TierListProps): ReactNode {
   const [query, setQuery] = useState('');
 
-  // Filter real-time berdasarkan nama, case-insensitive.
+  // Real-time filter by name, case-insensitive.
   const normalizedQuery = query.trim().toLowerCase();
   const filtered = normalizedQuery
     ? items.filter((item) => item.name.toLowerCase().includes(normalizedQuery))
     : items;
 
-  // Kelompokkan item per tier tanpa mengubah urutan di dalam kelompok.
+  // Group items per tier without changing the order inside each group.
   const groups = new Map<string, TierItem[]>();
   for (const item of filtered) {
     const canonicalLabel =
@@ -52,7 +52,7 @@ export default function TierList({
     }
   }
 
-  // Urutkan kelompok sesuai tierOrder; kelompok tak terdaftar dibuang ke bawah.
+  // Sort groups according to tierOrder; unlisted groups are pushed to the bottom.
   const orderedLabels = [
     ...tierOrder.filter((label) => groups.has(label)),
     ...Array.from(groups.keys()).filter((label) => !tierOrder.includes(label)),
@@ -63,40 +63,40 @@ export default function TierList({
 
   return (
     <section className={styles.wrapper}>
-      {/* Kolom pencarian hanya perlu tampil jika ada item untuk dicari. */}
+      {/* The search box only needs to appear when there are items to search. */}
       {items.length > 0 && (
         <input
           type="search"
           className={styles.searchInput}
-          placeholder="🔎 Cari nama…"
+          placeholder="🔎 Search by name…"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
-          aria-label="Cari item dalam tier list"
+          aria-label="Search items in the tier list"
         />
       )}
 
       {items.length === 0 ? (
-        // Array items memang kosong dari awal — bukan hasil filter pencarian.
+        // The items array is empty from the start — not a search filter result.
         <div className={styles.emptyState}>
           <p className={styles.emptyEmoji} aria-hidden="true">
             🥚
           </p>
-          <p className={styles.emptyTitle}>Data masih kosong</p>
+          <p className={styles.emptyTitle}>No data yet</p>
           <p className={styles.emptyHint}>
-            Belum ada item yang bisa ditampilkan di tier list ini — nantikan
-            pembaruan berikutnya!
+            There is nothing to show in this tier list yet — stay tuned for the
+            next update!
           </p>
         </div>
       ) : filtered.length === 0 ? (
-        // Ada item, tapi hasil filter pencarian tidak menemukan apa pun.
+        // There are items, but the search filter matched nothing.
         <div className={styles.emptyState}>
           <p className={styles.emptyEmoji} aria-hidden="true">
             🐔💨
           </p>
-          <p className={styles.emptyTitle}>Tidak ditemukan</p>
+          <p className={styles.emptyTitle}>Nothing found</p>
           <p className={styles.emptyHint}>
-            Ayamnya kabur lagi! Coba kata kunci lain atau kosongkan kotak
-            pencarian.
+            The chicken ran off again! Try a different keyword or clear the
+            search box.
           </p>
         </div>
       ) : (
@@ -112,7 +112,8 @@ export default function TierList({
                 </span>
                 <h3 className={styles.groupTitle}>Tier {label}</h3>
                 <span className={styles.groupCount}>
-                  {groupItems.length} item
+                  {groupItems.length}{' '}
+                  {groupItems.length === 1 ? 'item' : 'items'}
                 </span>
               </div>
               <div className={styles.grid}>

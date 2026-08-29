@@ -1,0 +1,43 @@
+{
+  "baseStats": {
+    "baseHP": 100,
+    "baseATK": 10,
+    "genePointBonusPerPoint": 0.015,
+    "maxGenePoints": 31,
+    "formula": "Gene Multiplier = 1 + (Gene Points x 0.015). Adjusted HP = 100 x Gene Multiplier. Adjusted ATK = 10 x Gene Multiplier. Base Multiplier = (Visible Stat + Adjusted Stat) / Reference Stat at 31 genes"
+  },
+  "genePointCapByRarity": [
+    { "tier": "Common", "maxPoints": 8 },
+    { "tier": "Uncommon", "maxPoints": 12 },
+    { "tier": "Rare", "maxPoints": 16 },
+    { "tier": "Epic", "maxPoints": 20 },
+    { "tier": "Legendary", "maxPoints": 24 },
+    { "tier": "Mythic", "maxPoints": 27 },
+    { "tier": "Divine", "maxPoints": 29 },
+    { "tier": "Celestial", "maxPoints": 30 },
+    { "tier": "Cosmic", "maxPoints": 31 },
+    { "tier": "Secret", "maxPoints": 31 }
+  ],
+  "ascensionChances": [
+    { "from": "Common", "to": "Uncommon", "chance": "25%" },
+    { "from": "Uncommon", "to": "Rare", "chance": "18%" },
+    { "from": "Rare", "to": "Epic", "chance": "12%" },
+    { "from": "Epic", "to": "Legendary", "chance": "8%" },
+    { "from": "Legendary", "to": "Mythic", "chance": "5%" },
+    { "from": "Mythic", "to": "Divine", "chance": "3%" },
+    { "from": "Divine", "to": "Celestial", "chance": "2%" },
+    { "from": "Celestial", "to": "Cosmic", "chance": "1%" },
+    { "from": "Cosmic", "to": "Secret", "chance": "0.5%" },
+    { "from": "Secret", "to": null, "chance": "0% (tier maksimum)" }
+  ],
+  "damageRng": {
+    "normalAutoAttack": { "chance": "85%", "range": "40-60% dari base damage", "note": "Base = ATK x 0.5 (Global Cut), lalu di-roll 80%-120%" },
+    "criticalAutoAttack": { "chance": "15%", "range": "80-120% dari base damage", "note": "Base auto-attack dikali 2x, lalu di-roll 80%-120%" },
+    "specialAbility": { "chance": "100% saat dipakai", "note": "Base = ATK x Ability Multiplier x 0.5 (Global Cut), lalu di-roll 80%-120% seperti auto-attack" }
+  },
+  "invertedMutation": {
+    "hatchChance": "0.5% dari telur manapun",
+    "statBoost": { "hp": "+15%", "atk": "+15%", "spd": "+5%", "pwr": "+5%" },
+    "fusionRule": "Fusi ayam utama + ayam Inverted: peluang sukses 50% jika tier sama, makin turun jika beda tier makin jauh. Fusi Inverted + Inverted = 100% sukses jadi Inverted."
+  }
+}

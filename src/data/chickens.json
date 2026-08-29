@@ -1,0 +1,1194 @@
+[
+  {
+    "name": "Storm Colossus",
+    "tier": "Secret",
+    "foundIn": "Colossus Egg (1%)",
+    "lays": "Fortune Egg (100%)",
+    "skill": "Stormcall",
+    "skillDesc": "Four to soften the yard, and one more to end the conversation"
+  },
+  {
+    "name": "Kraken Chicken",
+    "tier": "Secret",
+    "foundIn": "Admin Abuse",
+    "lays": "Colossus Egg (100%)",
+    "skill": "Abyssal Surge",
+    "skillDesc": null
+  },
+  {
+    "name": "Golden Goose",
+    "tier": "Secret",
+    "foundIn": "Fortune Egg (1%), Blazing Egg (25%)",
+    "lays": "Fortune Egg (100%)",
+    "skill": "Za Warudo",
+    "skillDesc": "Stops time, beats you senseless, and the damage lands at once"
+  },
+  {
+    "name": "404 Chick",
+    "tier": "Secret",
+    "foundIn": "Cursed Egg (<1%), Blazing Egg (8%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Not Found",
+    "skillDesc": "Stops existing for a few seconds, you cannot hit a 404"
+  },
+  {
+    "name": "Eclipse Hen",
+    "tier": "Secret",
+    "foundIn": "Ascension Egg (1%)",
+    "lays": "Colossus Egg (100%)",
+    "skill": "Black Sun",
+    "skillDesc": null
+  },
+  {
+    "name": "Catalyst Hen",
+    "tier": "Secret",
+    "foundIn": "Colossus Egg (<1%)",
+    "lays": "Fortune Egg (100%)",
+    "skill": "Reaction Ring",
+    "skillDesc": "Creates an unstable energy ring under the target, hit the ring shrinks inward, pulses several"
+  },
+  {
+    "name": "Sovereign Rooster",
+    "tier": "Cosmic",
+    "foundIn": "Fortune Egg (3%)",
+    "lays": "Fortune Egg (70%), Colossus Egg (30%)",
+    "skill": "Ascendant Core",
+    "skillDesc": "Summons a golden core above the strongest nearby enemy, the core charges briefly, then fires a"
+  },
+  {
+    "name": "Seraph Rooster",
+    "tier": "Cosmic",
+    "foundIn": "Ascension Egg (5%)",
+    "lays": "Colossus Egg (100%)",
+    "skill": "Heavenfall Choir",
+    "skillDesc": "Calls down several thin beams of light around the target, followed by one larger beam in"
+  },
+  {
+    "name": "Reaper Rooster",
+    "tier": "Cosmic",
+    "foundIn": "Haunt Egg (<1%), Blazing Egg (2%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Soul Toll",
+    "skillDesc": "Collects what is owed, and takes a cut of what you were carrying"
+  },
+  {
+    "name": "Nebula Hen",
+    "tier": "Cosmic",
+    "foundIn": "Void Egg (1%), Blazing Egg (2%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Stardust",
+    "skillDesc": "Fill the air with something old and slow, everyone in it gets slow too"
+  },
+  {
+    "name": "Prism Rooster",
+    "tier": "Celestial",
+    "foundIn": "Thunder Egg (<1%), Blazing Egg (2%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Refraction",
+    "skillDesc": "Splits the blow into three colours and sends each one somewhere different"
+  },
+  {
+    "name": "Overclock Rooster",
+    "tier": "Celestial",
+    "foundIn": "Circuit Egg (3%), Blazing Egg (2%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Turbo Boost",
+    "skillDesc": "Vents stored speed into the rest of the yard, they all speed up"
+  },
+  {
+    "name": "Oracle Chick",
+    "tier": "Celestial",
+    "foundIn": "Ascension Egg (12%)",
+    "lays": "Fortune Egg (25%), Colossus Egg (75%)",
+    "skill": "False Future",
+    "skillDesc": "Places three future markers away, and the real marker"
+  },
+  {
+    "name": "Radiant Fenghuang",
+    "tier": "Celestial",
+    "foundIn": "Royal Egg (1%), Blazing Egg (2%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Cycle of Ash",
+    "skillDesc": "Burns the fields down and makes it bloom in the same breath"
+  },
+  {
+    "name": "Crystal Hen",
+    "tier": "Celestial",
+    "foundIn": "Bloom Egg (<1%), Blazing Egg (2%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Facet",
+    "skillDesc": "Shafters into sharp shards that keep fighting, then reforms"
+  },
+  {
+    "name": "Zodiac Hen",
+    "tier": "Divine",
+    "foundIn": "Bloom Egg (2%), Blazing Egg (3%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Star Sign",
+    "skillDesc": "Draws a different sign every fight, none of them are good news for you"
+  },
+  {
+    "name": "Nine-Tail Hen",
+    "tier": "Divine",
+    "foundIn": "Royal Egg (2%), Blazing Egg (3%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Foxfire",
+    "skillDesc": "Nine tails, nine lights, and none of them miss"
+  },
+  {
+    "name": "Halo Hen",
+    "tier": "Divine",
+    "foundIn": "Ascension Egg (27%)",
+    "lays": "Colossus Egg (50%), Fortune Egg (50%)",
+    "skill": "Halo Bloom",
+    "skillDesc": "Creates a glowing halo under the target, the ring expands outward, pulls back inward, then"
+  },
+  {
+    "name": "Doll Hen",
+    "tier": "Divine",
+    "foundIn": "Haunt Egg (2%), Blazing Egg (3%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Voodoo",
+    "skillDesc": "Whatever lands on the doll lands on you, the doll is fine with that"
+  },
+  {
+    "name": "Aurora Hen",
+    "tier": "Divine",
+    "foundIn": "Thunder Egg (1%), Blazing Egg (3%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Northen Lights",
+    "skillDesc": "Draws a curtain of light, allies mend; enemies cannot see"
+  },
+  {
+    "name": "Void Rooster",
+    "tier": "Mythic",
+    "foundIn": "Void Egg (3%), Blazing Egg (3%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Event Horizon",
+    "skillDesc": "Draws a line around the pit, crossing it outward stops being an option"
+  },
+  {
+    "name": "Viper Hen",
+    "tier": "Mythic",
+    "foundIn": "Fang Egg (3%), Blazing Egg (5%)",
+    "lays": "Fortune Egg (60%), Fang Egg (40%)",
+    "skill": "Venom Bite",
+    "skillDesc": "The bite is the small part, you take the rest of it home with you"
+  },
+  {
+    "name": "Twin Rooster",
+    "tier": "Mythic",
+    "foundIn": "Royal Egg (3%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Split Image",
+    "skillDesc": "Becomes two, both of them are real and both of them are angry"
+  },
+  {
+    "name": "Talon Titan",
+    "tier": "Mythic",
+    "foundIn": "Colossus Egg (10%)",
+    "lays": "Fortune Egg (100%)",
+    "skill": "Titan Mode",
+    "skillDesc": "Transforms into a titan and rampages for a few seconds"
+  },
+  {
+    "name": "Skycrest Rooster",
+    "tier": "Mythic",
+    "foundIn": "Ascension Egg (53%)",
+    "lays": "Fortune Egg (70%), Colossus Egg (30%)",
+    "skill": "Skyline Split",
+    "skillDesc": "Draws a glowing line across the sky, after a short delay, it tears open and drops a fast wind slash"
+  },
+  {
+    "name": "Phoenix Hen",
+    "tier": "Mythic",
+    "foundIn": "Royal Egg (3%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Rebirth",
+    "skillDesc": "Dying is a step in the process, not the end of it"
+  },
+  {
+    "name": "Mime Hen",
+    "tier": "Mythic",
+    "foundIn": "Diner Egg (2%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Invisible Wall",
+    "skillDesc": "There is nothing there, you will not be getting past it"
+  },
+  {
+    "name": "Impostor Chick",
+    "tier": "Mythic",
+    "foundIn": "Cursed Egg (2%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Vent",
+    "skillDesc": "Looks exactly like one of yours until the moment it very much does not"
+  },
+  {
+    "name": "Hacker Hen",
+    "tier": "Mythic",
+    "foundIn": "Circuit Egg (4%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Lockout",
+    "skillDesc": "Nobody's special works for a while, no explanation given"
+  },
+  {
+    "name": "Ghost Hen",
+    "tier": "Mythic",
+    "foundIn": "Haunt Egg (3%), Blazing Egg (3%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Possess",
+    "skillDesc": "Takes the wheel for a while, you get it back eventually"
+  },
+  {
+    "name": "Bulwark Knight",
+    "tier": "Mythic",
+    "foundIn": "Ordnance Egg (3%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Holy Ground",
+    "skillDesc": "Plants the banner, inside that circle, only those rules count"
+  },
+  {
+    "name": "Chameleon Hen",
+    "tier": "Mythic",
+    "foundIn": "Fang Egg (2%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Mimicry",
+    "skillDesc": "Watches your special land, learns it on the spot, and hands it straight back"
+  },
+  {
+    "name": "Baron Cluck",
+    "tier": "Mythic",
+    "foundIn": "Royal Egg (6%), Fortune Egg (43%), Arena Egg (2%), Blazing Egg (9%)",
+    "lays": "Fortune Egg (100%)",
+    "skill": "Za Warudo",
+    "skillDesc": "Stops time, beats you senseless, and the damage lands at once"
+  },
+  {
+    "name": "Twister Hen",
+    "tier": "Legendary",
+    "foundIn": "Thunder Egg (3%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Cyclone",
+    "skillDesc": "Becomes the funnel and takes the whole pit along for the ride"
+  },
+  {
+    "name": "Tank Rooster",
+    "tier": "Legendary",
+    "foundIn": "Ordnance Egg (3%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Treads",
+    "skillDesc": "Stops pretending to be a chicken and becomes the vehicle instead"
+  },
+  {
+    "name": "Sniper Rooster",
+    "tier": "Legendary",
+    "foundIn": "Ordnance Egg (4%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "One Shot",
+    "skillDesc": "Lines up one perfect shot, only needs to fire once"
+  },
+  {
+    "name": "???",
+    "tier": "Legendary",
+    "foundIn": "-",
+    "lays": "Royal Egg (60%), Fortune Egg (40%)",
+    "skill": "???",
+    "skillDesc": null
+  },
+  {
+    "name": "Shadow Rooster",
+    "tier": "Legendary",
+    "foundIn": "Haunt Egg (5%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Phase",
+    "skillDesc": "Goes flat for a moment, every hit passes through the floor instead"
+  },
+  {
+    "name": "Pastel Goth Hen",
+    "tier": "Legendary",
+    "foundIn": "Bloom Egg (6%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Moody",
+    "skillDesc": "Two settings, no warning, one of them heals and the other one really does not"
+  },
+  {
+    "name": "Mecha Rooster",
+    "tier": "Legendary",
+    "foundIn": "Circuit Egg (8%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Suit Up",
+    "skillDesc": "Bolts yard scrap on and comes back twice the size"
+  },
+  {
+    "name": "Magnet Hen",
+    "tier": "Legendary",
+    "foundIn": "Circuit Egg (8%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Polarity",
+    "skillDesc": "Everything loose in the pit decides it would rather be over there"
+  },
+  {
+    "name": "Janitor Rooster",
+    "tier": "Legendary",
+    "foundIn": "Diner Egg (4%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Wet Floor",
+    "skillDesc": "The sign was out, that is legally the end of it"
+  },
+  {
+    "name": "Jackal Rooster",
+    "tier": "Legendary",
+    "foundIn": "Royal Egg (6%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Judgement",
+    "skillDesc": "Weighs What is left of you againts a feather, it rarely goes well"
+  },
+  {
+    "name": "Ironcluck",
+    "tier": "Legendary",
+    "foundIn": "Colossus Egg (15%)",
+    "lays": "Royal Egg (40%), Fortune Egg (60%)",
+    "skill": "Toro Bravo",
+    "skillDesc": "Glows red, charges the lane, and launches everyone skyward"
+  },
+  {
+    "name": "Idol Hen",
+    "tier": "Legendary",
+    "foundIn": "Bloom Egg (6%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Crowd Call",
+    "skillDesc": "Calls in the crowd, tiny fans flood the pit with things to throw"
+  },
+  {
+    "name": "Hive Rooster",
+    "tier": "Legendary",
+    "foundIn": "Fang Egg (3%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Swarm",
+    "skillDesc": null
+  },
+  {
+    "name": "Glam Hen",
+    "tier": "Legendary",
+    "foundIn": "Charm Egg (3%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Spotlight",
+    "skillDesc": null
+  },
+  {
+    "name": "Founder Rooster",
+    "tier": "Legendary",
+    "foundIn": "Thunder Egg (3%), Royal Egg (6%), Fortune Egg (53%), Fang Egg (3%), Blazing Egg (8%), Ordnance Egg (5%)",
+    "lays": "Royal Egg (40%), Fortune Egg (35%), Colossus Egg (25%)",
+    "skill": "Titan Mode",
+    "skillDesc": "Transform into a titan and rampages for a few seconds"
+  },
+  {
+    "name": "Deep Fried Hen",
+    "tier": "Legendary",
+    "foundIn": "Cursed Egg (4%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Overexposure",
+    "skillDesc": null
+  },
+  {
+    "name": "Cockatrice",
+    "tier": "Legendary",
+    "foundIn": "Royal Egg (6%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Wyrm Breath",
+    "skillDesc": null
+  },
+  {
+    "name": "Belt Champion",
+    "tier": "Legendary",
+    "foundIn": "Arena Egg (2%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Crowd Roar",
+    "skillDesc": null
+  },
+  {
+    "name": "Bravo Rooster",
+    "tier": "Legendary",
+    "foundIn": "Fang Egg (3%), Blazing Egg (5%)",
+    "lays": "Fortune Egg (50%), Fang Egg (50%)",
+    "skill": "Toro Bravo",
+    "skillDesc": null
+  },
+  {
+    "name": "Blitz Rooster",
+    "tier": "Legendary",
+    "foundIn": "Arena Egg (2%), Blazing Egg (5%)",
+    "lays": "Fortune Egg (55%), Arena Egg (45%)",
+    "skill": "Overdrive",
+    "skillDesc": null
+  },
+  {
+    "name": "Barista Hen",
+    "tier": "Legendary",
+    "foundIn": "Diner Egg (4%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Espresso Shot",
+    "skillDesc": null
+  },
+  {
+    "name": "Astro Chick",
+    "tier": "Legendary",
+    "foundIn": "Thunder Egg (11%), Void Egg (5%)",
+    "lays": "Thunder Egg (30%), Void Egg (70%)",
+    "skill": "Low Gravity",
+    "skillDesc": null
+  },
+  {
+    "name": "Agent Cluck",
+    "tier": "Legendary",
+    "foundIn": "Arena Egg (2%), Blazing Egg (5%)",
+    "lays": "Fortune Egg (45%), Arena Egg (55%)",
+    "skill": "Smokescreen",
+    "skillDesc": null
+  },
+  {
+    "name": "Cauldron Hen",
+    "tier": "Epic",
+    "foundIn": "Bloom Egg (12%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Bad Brew",
+    "skillDesc": null
+  },
+  {
+    "name": "Vampire Rooster",
+    "tier": "Epic",
+    "foundIn": "Haunt Egg (8%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Blood Draw",
+    "skillDesc": null
+  },
+  {
+    "name": "Valkyrie Hen",
+    "tier": "Epic",
+    "foundIn": "Royal Egg (9%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Ride of The Fallen",
+    "skillDesc": null
+  },
+  {
+    "name": "Unicorn Hen",
+    "tier": "Epic",
+    "foundIn": "Bloom Egg (12%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Rainbow Trail",
+    "skillDesc": null
+  },
+  {
+    "name": "Spider Chicken",
+    "tier": "Epic",
+    "foundIn": "Royal Egg (9%), Arena Egg (11%)",
+    "lays": "Arena Egg (40%), Fang Egg (60%)",
+    "skill": "Web Shot",
+    "skillDesc": null
+  },
+  {
+    "name": "Sandstrom Rooster",
+    "tier": "Epic",
+    "foundIn": "Thunder Egg (5%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Grit Strom",
+    "skillDesc": null
+  },
+  {
+    "name": "Singularity Hen",
+    "tier": "Epic",
+    "foundIn": "Void Egg (8%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Collapse",
+    "skillDesc": null
+  },
+  {
+    "name": "Shockwave Hen",
+    "tier": "Epic",
+    "foundIn": "Colossus Egg (28%)",
+    "lays": "Royal Egg (70%), Fortune Egg (30%)",
+    "skill": "Meteor Dive",
+    "skillDesc": null
+  },
+  {
+    "name": "Shark Chicken",
+    "tier": "Epic",
+    "foundIn": "Fang Egg (5%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Fin Rush",
+    "skillDesc": null
+  },
+  {
+    "name": "Orbital Hen",
+    "tier": "Epic",
+    "foundIn": "Void Egg (8%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Strike From Above",
+    "skillDesc": null
+  },
+  {
+    "name": "Sapper Hen",
+    "tier": "Epic",
+    "foundIn": "Ordnance Egg (7%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Mine Field",
+    "skillDesc": null
+  },
+  {
+    "name": "Shadow Ninja",
+    "tier": "Epic",
+    "foundIn": "Ordnance Egg (7%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Smoke Clone",
+    "skillDesc": null
+  },
+  {
+    "name": "Mermaid Hen",
+    "tier": "Epic",
+    "foundIn": "Bloom Egg (14%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Siren Song",
+    "skillDesc": null
+  },
+  {
+    "name": "Magma Rooster",
+    "tier": "Epic",
+    "foundIn": "Thunder Egg (5%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Lava Floor",
+    "skillDesc": null
+  },
+  {
+    "name": "Loco Rooster",
+    "tier": "Epic",
+    "foundIn": "Ordnance Egg (7%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Bazooka",
+    "skillDesc": null
+  },
+  {
+    "name": "Laser Rooster",
+    "tier": "Epic",
+    "foundIn": "Circuit Egg (13%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Sweep Beam",
+    "skillDesc": null
+  },
+  {
+    "name": "Flamer Rooster",
+    "tier": "Epic",
+    "foundIn": "Ordnance Egg (7%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Burn Line",
+    "skillDesc": null
+  },
+  {
+    "name": "This Is Fine",
+    "tier": "Epic",
+    "foundIn": "Cursed Egg (6%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Denial",
+    "skillDesc": null
+  },
+  {
+    "name": "Fairy Hen",
+    "tier": "Epic",
+    "foundIn": "Bloom Egg (14%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Pixie Dust",
+    "skillDesc": null
+  },
+  {
+    "name": "DJ Rooster",
+    "tier": "Epic",
+    "foundIn": "Diner Egg (6%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Drop The Beat",
+    "skillDesc": null
+  },
+  {
+    "name": "Crest Rooster",
+    "tier": "Epic",
+    "foundIn": "Scratch Egg (5%), Thunder Egg (5%), Royal Egg (9%)",
+    "lays": "Thunder Egg (40%), Royal Egg (60%)",
+    "skill": "Energy Wave",
+    "skillDesc": null
+  },
+  {
+    "name": "Commando Rooster",
+    "tier": "Epic",
+    "foundIn": "Thunder Egg (12%), Ordnance Egg (7%)",
+    "lays": "Thunder Egg (30%), Ordnance Egg (70%)",
+    "skill": "Turret",
+    "skillDesc": null
+  },
+  {
+    "name": "Comet Rooster",
+    "tier": "Epic",
+    "foundIn": "Void Egg (8%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Meteor Dive",
+    "skillDesc": null
+  },
+  {
+    "name": "Capoera Rooster",
+    "tier": "Epic",
+    "foundIn": "Arena Egg (4%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Swap Step",
+    "skillDesc": null
+  },
+  {
+    "name": "Monarch Hen",
+    "tier": "Epic",
+    "foundIn": "Bloom Egg (14%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Metamorphosis",
+    "skillDesc": null
+  },
+  {
+    "name": "Bunker Hen",
+    "tier": "Epic",
+    "foundIn": "Fang Egg (5%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Roll Out",
+    "skillDesc": null
+  },
+  {
+    "name": "Southpaw Hen",
+    "tier": "Epic",
+    "foundIn": "Arena Egg (4%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Counter",
+    "skillDesc": null
+  },
+  {
+    "name": "Thunderclap",
+    "tier": "Epic",
+    "foundIn": "Thunder Egg (5%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Sound Barrier",
+    "skillDesc": null
+  },
+  {
+    "name": "Beast Rooster",
+    "tier": "Epic",
+    "foundIn": "Fang Egg (5%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Frenzy",
+    "skillDesc": null
+  },
+  {
+    "name": "Basilisk Rooster",
+    "tier": "Epic",
+    "foundIn": "Royal Egg (9%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Stone Gaze",
+    "skillDesc": null
+  },
+  {
+    "name": "Little Green Chick",
+    "tier": "Epic",
+    "foundIn": "Void Egg (8%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Mind Ray",
+    "skillDesc": null
+  },
+  {
+    "name": "Viking Rooster",
+    "tier": "Rare",
+    "foundIn": "Nest Egg (2%), Scratch Egg (8%), Thunder Egg (7%), Fang Egg (8%)",
+    "lays": "Scratch Egg (30%), Thunder Egg (70%)",
+    "skill": "Mjolnir",
+    "skillDesc": null
+  },
+  {
+    "name": "Tsunami Hen",
+    "tier": "Rare",
+    "foundIn": "Thunder Egg (7%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Wave Break",
+    "skillDesc": null
+  },
+  {
+    "name": "Tengu Rooster",
+    "tier": "Rare",
+    "foundIn": "Royal Egg (15%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Gale Fan",
+    "skillDesc": null
+  },
+  {
+    "name": "Taser Hen",
+    "tier": "Rare",
+    "foundIn": "Scratch Egg (12%), Circuit Egg (23%)",
+    "lays": "Scratch Egg (25%), Circuit Egg (75%)",
+    "skill": "Stun Baton",
+    "skillDesc": null
+  },
+  {
+    "name": "Sumo Rooster",
+    "tier": "Rare",
+    "foundIn": "Arena Egg (6%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Belly Slam",
+    "skillDesc": null
+  },
+  {
+    "name": "Winger Hen",
+    "tier": "Rare",
+    "foundIn": "Arena Egg (6%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Bicycle Kick",
+    "skillDesc": null
+  },
+  {
+    "name": "Solar Rooster",
+    "tier": "Rare",
+    "foundIn": "Void Egg (14%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Flare",
+    "skillDesc": null
+  },
+  {
+    "name": "Slugger Hen",
+    "tier": "Rare",
+    "foundIn": "Scratch Egg (8%), Arena Egg (6%)",
+    "lays": "Scratch Egg (25%), Arena Egg (75%)",
+    "skill": "Home Run",
+    "skillDesc": null
+  },
+  {
+    "name": "Sigma Rooster",
+    "tier": "Rare",
+    "foundIn": "Cursed Egg (9%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Grindset",
+    "skillDesc": null
+  },
+  {
+    "name": "Sergeant Hen",
+    "tier": "Rare",
+    "foundIn": "Scratch Egg (8%), Thunder Egg (7%), Ordnance Egg (11%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Egg Missile",
+    "skillDesc": null
+  },
+  {
+    "name": "Rumble Rooster",
+    "tier": "Rare",
+    "foundIn": "Colossus Egg (46%)",
+    "lays": "Thunder Egg (65%), Royal Egg (35%)",
+    "skill": "Mjolnir",
+    "skillDesc": null
+  },
+  {
+    "name": "Riot Hen",
+    "tier": "Rare",
+    "foundIn": "Ordnance Egg (11%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Bulwark",
+    "skillDesc": null
+  },
+  {
+    "name": "Quake Rooster",
+    "tier": "Rare",
+    "foundIn": "Thunder Egg (7%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Fault Line",
+    "skillDesc": null
+  },
+  {
+    "name": "Puffer Hen",
+    "tier": "Rare",
+    "foundIn": "Fang Egg (8%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Inflate",
+    "skillDesc": null
+  },
+  {
+    "name": "Plumber Hen",
+    "tier": "Rare",
+    "foundIn": "Diner Egg (9%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Pipe Warp",
+    "skillDesc": null
+  },
+  {
+    "name": "Nugget Chick",
+    "tier": "Rare",
+    "foundIn": "Diner Egg (9%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Not Food",
+    "skillDesc": null
+  },
+  {
+    "name": "Nano Rooster",
+    "tier": "Rare",
+    "foundIn": "Circuit Egg (21%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Reassemble",
+    "skillDesc": null
+  },
+  {
+    "name": "Manicure Hen",
+    "tier": "Rare",
+    "foundIn": "Charm Egg (8%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Sharp Look",
+    "skillDesc": null
+  },
+  {
+    "name": "Wrapped Hen",
+    "tier": "Rare",
+    "foundIn": "Haunt Egg (13%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Bandage Bind",
+    "skillDesc": null
+  },
+  {
+    "name": "Medic Hen",
+    "tier": "Rare",
+    "foundIn": "Ordnance Egg (11%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Field Kit",
+    "skillDesc": null
+  },
+  {
+    "name": "Kitty Chick",
+    "tier": "Rare",
+    "foundIn": "Charm Egg (8%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Cat Nap",
+    "skillDesc": null
+  },
+  {
+    "name": "Karaoke Rooster",
+    "tier": "Rare",
+    "foundIn": "Cursed Egg (9%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Bait Track",
+    "skillDesc": null
+  },
+  {
+    "name": "Sweethearth Hen",
+    "tier": "Rare",
+    "foundIn": "Bloom Egg (21%)",
+    "lays": "Bloom Egg (100%)",
+    "skill": "Charm",
+    "skillDesc": null
+  },
+  {
+    "name": "Frostbite Hen",
+    "tier": "Rare",
+    "foundIn": "Thunder Egg (7%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Deep Freeze",
+    "skillDesc": null
+  },
+  {
+    "name": "Drone Hen",
+    "tier": "Rare",
+    "foundIn": "Circuit Egg (21%)",
+    "lays": "Circuit Egg (100%)",
+    "skill": "Recon Swarm",
+    "skillDesc": null
+  },
+  {
+    "name": "Creepy Clown",
+    "tier": "Rare",
+    "foundIn": "Arena Egg (11%), Haunt Egg (11%)",
+    "lays": "Arena Egg (25%), Haunt Egg (75%)",
+    "skill": "Balloon Trap",
+    "skillDesc": null
+  },
+  {
+    "name": "Cheer Chick",
+    "tier": "Rare",
+    "foundIn": "Charm Egg (8%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Team Spirit",
+    "skillDesc": null
+  },
+  {
+    "name": "Bombardier Rooster",
+    "tier": "Rare",
+    "foundIn": "Fang Egg (8%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Boiling Spray",
+    "skillDesc": null
+  },
+  {
+    "name": "Rooster Of Fortune",
+    "tier": "Rare",
+    "foundIn": "Royal Egg (15%)",
+    "lays": "Royal Egg (100%)",
+    "skill": "Lucky Crow",
+    "skillDesc": null
+  },
+  {
+    "name": "Ballerina Hen",
+    "tier": "Rare",
+    "foundIn": "Charm Egg (11%)",
+    "lays": "Bloom Egg (70%), Charm Egg 30%)",
+    "skill": "Grand Jete",
+    "skillDesc": null
+  },
+  {
+    "name": "Sushi Hen",
+    "tier": "Uncommon",
+    "foundIn": "Diner Egg (14%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Wasabi Bomb",
+    "skillDesc": null
+  },
+  {
+    "name": "Stonks Hen",
+    "tier": "Uncommon",
+    "foundIn": "Cursed Egg (15%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Line Goes Up",
+    "skillDesc": null
+  },
+  {
+    "name": "Spa Hen",
+    "tier": "Uncommon",
+    "foundIn": "Charm Egg (11%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Mud Mask",
+    "skillDesc": null
+  },
+  {
+    "name": "Skater Chick",
+    "tier": "Uncommon",
+    "foundIn": "Arena Egg (8%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Grind",
+    "skillDesc": null
+  },
+  {
+    "name": "Ronin Hen",
+    "tier": "Uncommon",
+    "foundIn": "Ordnance Egg (16%)",
+    "lays": "Ordnance Egg (100%)",
+    "skill": "Ten Cuts",
+    "skillDesc": null
+  },
+  {
+    "name": "Reek Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Fang Egg (11%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Foul Cloud",
+    "skillDesc": null
+  },
+  {
+    "name": "Moonwalk Hen",
+    "tier": "Uncommon",
+    "foundIn": "Void Egg (19%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Lunar Step",
+    "skillDesc": null
+  },
+  {
+    "name": "Mantis Hen",
+    "tier": "Uncommon",
+    "foundIn": "Fang Egg (11%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Blade Rush",
+    "skillDesc": null
+  },
+  {
+    "name": "Masked Luchador",
+    "tier": "Uncommon",
+    "foundIn": "Arena Egg (8%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Top Rope",
+    "skillDesc": null
+  },
+  {
+    "name": "Jack Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Haunt Egg (17%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Lantern",
+    "skillDesc": null
+  },
+  {
+    "name": "Farmer Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Nest Egg (18%), Scratch Egg (11%)",
+    "lays": "Nest Egg (60%), Scratch Egg (40%)",
+    "skill": "Abduction",
+    "skillDesc": null
+  },
+  {
+    "name": "Eel Hen",
+    "tier": "Uncommon",
+    "foundIn": "Fang Egg (11%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Live Wire",
+    "skillDesc": null
+  },
+  {
+    "name": "Cosmo Brat",
+    "tier": "Uncommon",
+    "foundIn": "Nest Egg (10%), Scratch Egg (11%), Grudge (100%)",
+    "lays": null,
+    "skill": "Black Hole",
+    "skillDesc": null
+  },
+  {
+    "name": "Chef Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Diner Egg (16%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "Flambe",
+    "skillDesc": null
+  },
+  {
+    "name": "Caddie Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Arena Egg (8%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Hole In One",
+    "skillDesc": null
+  },
+  {
+    "name": "Bucket Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Diner Egg (14%)",
+    "lays": "Diner Egg (100%)",
+    "skill": "The Bucket",
+    "skillDesc": null
+  },
+  {
+    "name": "Bow Chick",
+    "tier": "Uncommon",
+    "foundIn": "Scratch Egg (12%), Charm Egg (11%)",
+    "lays": "Scratch Egg (30%), Charm Egg (70%)",
+    "skill": "RIbbon Whip",
+    "skillDesc": null
+  },
+  {
+    "name": "Bonk Hen",
+    "tier": "Uncommon",
+    "foundIn": "Cursed Egg (15%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Bat of Shame",
+    "skillDesc": null
+  },
+  {
+    "name": "Bone Rooster",
+    "tier": "Uncommon",
+    "foundIn": "Haunt Egg (17%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Rattle",
+    "skillDesc": null
+  },
+  {
+    "name": "Boba Hen",
+    "tier": "Uncommon",
+    "foundIn": "Charm Egg (11%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Pearl Shot",
+    "skillDesc": null
+  },
+  {
+    "name": "Zombie Chick",
+    "tier": "Common",
+    "foundIn": "Haunt Egg (23%)",
+    "lays": "Haunt Egg (100%)",
+    "skill": "Rot",
+    "skillDesc": null
+  },
+  {
+    "name": "Strike Hen",
+    "tier": "Common",
+    "foundIn": "Arena Egg (11%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Perfect Strike",
+    "skillDesc": null
+  },
+  {
+    "name": "Static Chick",
+    "tier": "Common",
+    "foundIn": "Thunder Egg (14%)",
+    "lays": "Thunder Egg (100%)",
+    "skill": "Static Cheeks",
+    "skillDesc": null
+  },
+  {
+    "name": "Snapper Rooster",
+    "tier": "Common",
+    "foundIn": "Fang Egg (15%)",
+    "lays": "Fang Egg (100%)",
+    "skill": "Cavitation Snap",
+    "skillDesc": null
+  },
+  {
+    "name": "Enforcer Rooster",
+    "tier": "Common",
+    "foundIn": "Arena Egg (11%)",
+    "lays": "Arena Egg (100%)",
+    "skill": "Slapshot",
+    "skillDesc": null
+  },
+  {
+    "name": "Probe Rooster",
+    "tier": "Common",
+    "foundIn": "Void Egg (25%)",
+    "lays": "Void Egg (100%)",
+    "skill": "Beam Me",
+    "skillDesc": null
+  },
+  {
+    "name": "Plush Chick",
+    "tier": "Common",
+    "foundIn": "Charm Egg (15%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Squeeze",
+    "skillDesc": null
+  },
+  {
+    "name": "Pizza Rooster",
+    "tier": "Common",
+    "foundIn": "Scratch Egg (12%), Diner Egg (21%)",
+    "lays": "Scratch Egg (20%), Diner Egg (80%)",
+    "skill": "Delivery",
+    "skillDesc": null
+  },
+  {
+    "name": "NPC Chick",
+    "tier": "Common",
+    "foundIn": "Scratch Egg (12%), Cursed Egg (20%)",
+    "lays": "Scratch Egg (20%), Cursed Egg (80%)",
+    "skill": "Loop",
+    "skillDesc": null
+  },
+  {
+    "name": "Stone Face",
+    "tier": "Common",
+    "foundIn": "Cursed Egg (19%)",
+    "lays": "Cursed Egg (100%)",
+    "skill": "Deadpan",
+    "skillDesc": null
+  },
+  {
+    "name": "Cupcake Chick",
+    "tier": "Common",
+    "foundIn": "Charm Egg (15%)",
+    "lays": "Charm Egg (100%)",
+    "skill": "Sprinkle Burst",
+    "skillDesc": null
+  },
+  {
+    "name": "Classic Rooster",
+    "tier": "Common",
+    "foundIn": "Nest Egg (70%)",
+    "lays": "Nest Egg (100%)",
+    "skill": "Iaido",
+    "skillDesc": null
+  }
+]

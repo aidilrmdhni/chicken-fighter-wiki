@@ -1,13 +1,13 @@
 ---
 title: Tier List
-description: Dua tier list terpisah untuk Grow A Chicken Fighter — Chicken (rarity) dan Skill (kekuatan battle) — karena keduanya diukur dengan standar berbeda.
+description: Two separate tier lists for Grow A Chicken Fighter — Chickens (rarity) and Skills (battle power) — because each is measured by a different standard.
 ---
 
 # Tier List 🏆
 
-Kategori ini berisi **dua tier list terpisah**, karena keduanya diukur dengan standar yang berbeda:
+This category contains **two separate tier lists**, because each is measured by a different standard:
 
-- **[Tier List Skill](/docs/tier-list/skill)** — mengukur **kekuatan battle**: seberapa efektif efek skill saat bertarung (damage, heal, utilitas). Datanya dikumpulkan dari dataset komunitas & riset publik, lengkap dengan pencarian instan dan penanda build meta.
-- **[Tier List Chicken](/docs/tier-list/chicken)** — mengukur **rarity/kelangkaan**: seberapa sulit sebuah chicken didapatkan. Halaman ini masih kosong karena peringkat power chicken butuh pengujian manual, bukan sekadar angka di deskripsi game.
+- **[Skill Tier List](/docs/tier-list/skill)** — measures **battle strength**: how effective a skill's effects are in a fight (damage, heals, utility). Data is collected from community datasets & public research, complete with instant search and meta build markers.
+- **[Chicken Tier List](/docs/tier-list/chicken)** — measures **rarity**: how hard a chicken is to obtain, across all ten tiers from Common up to Secret. Built directly from the community-verified chicken dataset.
 
-Pilih tier list yang ingin kamu lihat dari daftar di atas. Untuk sumber perolehan tiap chicken & skill, cek [Daftar Ayam](/docs/karakter/daftar-ayam-contoh).
+Pick the tier list you want to browse from the list above. For the source of every chicken & skill, check the [Characters page](/docs/characters).

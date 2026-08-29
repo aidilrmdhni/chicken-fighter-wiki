@@ -6,8 +6,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Grow A Chicken Fighter Wiki',
-  tagline: 'Wiki, Guide, dan Tier List tidak resmi untuk Grow A Chicken Fighter (Roblox)',
-  // Favicon masih menunjuk ke file bawaan (static/img/favicon.ico) sampai favicon custom disediakan.
+  tagline: 'Unofficial wiki, guide, and tier list for Grow A Chicken Fighter (Roblox)',
+  // Favicon still points to the default file (static/img/favicon.ico) until a custom favicon is provided.
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -25,9 +25,9 @@ const config: Config = {
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'aidilrmdhni', // GitHub org/user name.
   projectName: 'chicken-fighter-wiki', // Repo name.
-  // Branch tujuan untuk perintah `docusaurus deploy` (metode CLI legacy).
-  // Tidak digunakan oleh workflow GitHub Actions (.github/workflows/deploy.yml),
-  // tapi tetap diset agar konsisten jika suatu saat metode CLI dipakai.
+  // Target branch for the `docusaurus deploy` command (legacy CLI method).
+  // Not used by the GitHub Actions workflow (.github/workflows/deploy.yml),
+  // but kept set for consistency in case the CLI method is ever used.
   deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
@@ -49,9 +49,9 @@ const config: Config = {
           // Remove this to remove the "edit this page" links.
           editUrl: 'https://github.com/aidilrmdhni/chicken-fighter-wiki/edit/main/docs/',
         },
-        // Plugin blog dimatikan: konten blog bawaan sudah dihapus dan semua
-        // link Blog telah dibersihkan dari navbar/footer agar tidak ada
-        // broken link (onBrokenLinks: 'throw').
+        // The blog plugin is disabled: the default blog content has been removed
+        // and every Blog link has been cleaned from the navbar/footer so there
+        // are no broken links (onBrokenLinks: 'throw').
         blog: false,
         theme: {
           customCss: './src/css/custom.css',
@@ -73,9 +73,10 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
-        {to: '/docs/karakter', label: 'Karakter', position: 'left'},
+        {to: '/docs/characters', label: 'Characters', position: 'left'},
+        {to: '/docs/abilities', label: 'Abilities', position: 'left'},
         {to: '/docs/tier-list', label: 'Tier List', position: 'left'},
-        {to: '/docs/panduan', label: 'Panduan', position: 'left'},
+        {to: '/docs/guides', label: 'Guides', position: 'left'},
         {
           href: 'https://github.com/aidilrmdhni/chicken-fighter-wiki',
           label: 'GitHub',
@@ -90,16 +91,20 @@ const config: Config = {
           title: 'Docs',
           items: [
             {
-              label: 'Karakter',
-              to: '/docs/karakter',
+              label: 'Characters',
+              to: '/docs/characters',
+            },
+            {
+              label: 'Abilities',
+              to: '/docs/abilities',
             },
             {
               label: 'Tier List',
               to: '/docs/tier-list',
             },
             {
-              label: 'Panduan',
-              to: '/docs/panduan',
+              label: 'Guides',
+              to: '/docs/guides',
             },
           ],
         },

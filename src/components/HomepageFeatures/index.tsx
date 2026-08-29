@@ -11,31 +11,31 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Karakter',
+    title: 'Characters',
     emoji: '🐔',
     description: (
-      <>Pelajari statistik, kemampuan khusus, dan cara mendapatkan setiap karakter ayam yang bisa kamu kumpulkan.</>
+      <>Browse the full roster — stats, native skills, and how to obtain every collectible chicken in the game.</>
     ),
   },
   {
-    title: 'Item',
-    emoji: '🎒',
+    title: 'Abilities',
+    emoji: '⚔️',
     description: (
-      <>Cari tahu fungsi setiap item dan mana yang paling berguna untuk memperkuat ayammu dalam pertarungan.</>
+      <>Look up every combat ability with its total damage, cast time, and full effect breakdown.</>
     ),
   },
   {
     title: 'Tier List',
     emoji: '🏆',
     description: (
-      <>Lihat peringkat terbaru karakter dan item terbaik untuk menyusun strategi pertarungan yang menang.</>
+      <>Check the latest rankings of chickens and skills to build a winning battle strategy.</>
     ),
   },
   {
-    title: 'Panduan',
+    title: 'Guides',
     emoji: '📖',
     description: (
-      <>Ikuti panduan lengkap mulai dari langkah awal untuk pemula hingga strategi lanjutan bagi petarung ahli.</>
+      <>Follow complete guides, from beginner basics to advanced strategies for veteran fighters.</>
     ),
   },
 ];

@@ -1,0 +1,120 @@
+---
+title: Mechanics & Formulas
+description: Base stats, gene point caps per rarity, ascension chances, damage rolls, and the Inverted mutation in Grow A Chicken Fighter.
+sidebar_position: 2
+---
+
+# Mechanics & Formulas 🧪
+
+This page collects the core math of **Grow A Chicken Fighter**: how base stats work, how many gene points each rarity can hold, what the ascension odds look like, how damage rolls are calculated, and how the Inverted mutation behaves. All numbers come from community data collection — if the game gets patched, this page should be updated too.
+
+For the gameplay loop itself, start with [Basic Mechanics](/docs/guides/mechanics-basics).
+
+## Base Stats
+
+Every chicken starts from the same base values:
+
+| Stat | Base Value |
+| --- | --- |
+| HP | 100 |
+| ATK | 10 |
+
+On top of the base stats, **gene points** (earned from events like UFO Invasion) multiply both stats. Each point is worth **+1.5%**:
+
+```text
+Gene Multiplier = 1 + (Gene Points × 0.015)
+Adjusted HP     = 100 × Gene Multiplier
+Adjusted ATK    = 10  × Gene Multiplier
+```
+
+The hard cap is **31 gene points**, i.e. a Gene Multiplier of **1.465** — up to **+46.5%** HP and ATK. How many of those points a chicken can actually hold depends on its rarity, as shown below.
+
+When comparing chickens measured at different gene counts, the dataset normalizes stats with:
+
+```text
+Base Multiplier = (Visible Stat + Adjusted Stat) / Reference Stat at 31 genes
+```
+
+In other words: take a chicken's visible stat, add its gene-adjusted stat, and scale the result against the reference stat of a fully-gen'd (31-point) chicken to estimate the hidden base multiplier.
+
+## Gene Point Cap per Rarity
+
+Higher-rarity chickens can hold more gene points — one more reason tier jumps matter:
+
+| Rarity | Max Gene Points |
+| --- | --- |
+| Common | 8 |
+| Uncommon | 12 |
+| Rare | 16 |
+| Epic | 20 |
+| Legendary | 24 |
+| Mythic | 27 |
+| Divine | 29 |
+| Celestial | 30 |
+| Cosmic | 31 |
+| Secret | 31 |
+
+## Ascension Chances
+
+**Ascension** pushes a chicken up to the next rarity tier. The success odds shrink fast as you climb:
+
+| From | To | Success Chance |
+| --- | --- | --- |
+| Common | Uncommon | 25% |
+| Uncommon | Rare | 18% |
+| Rare | Epic | 12% |
+| Epic | Legendary | 8% |
+| Legendary | Mythic | 5% |
+| Mythic | Divine | 3% |
+| Divine | Celestial | 2% |
+| Celestial | Cosmic | 1% |
+| Cosmic | Secret | 0.5% |
+| Secret | — | 0% (maximum tier) |
+
+:::tip
+
+At the top end, ascending is a long grind: Celestial → Cosmic succeeds 1% of the time, and Cosmic → Secret only 0.5%. Plan your gene spending accordingly.
+
+:::
+
+## Damage Rolls (RNG)
+
+Damage numbers are never fixed — every hit is rolled between **80% and 120%** of its base value. What differs between hit types is how that base value is built:
+
+| Hit Type | Trigger Chance | Damage | How It's Calculated |
+| --- | --- | --- | --- |
+| Normal auto-attack | 85% | 40–60% of ATK | Base = ATK × 0.5 (global cut), then rolled 80–120% |
+| Critical auto-attack | 15% | 80–120% of ATK | Base auto-attack damage × 2, then rolled 80–120% |
+| Special ability | 100% when used | 40–60% of ATK × ability multiplier | Base = ATK × ability multiplier × 0.5 (global cut), then rolled 80–120% like auto-attacks |
+
+A few things worth noting:
+
+- The **global cut** (× 0.5) applies to everything — auto-attacks and abilities alike.
+- A **critical hit** simply doubles the auto-attack's base before the roll, which is why crits land at 80–120% of ATK instead of 40–60%.
+- **Abilities don't roll a trigger chance** — they always take effect when used, with the same 80–120% roll applied on top of their multiplier. The "Total Damage" percentages in the [Abilities database](/docs/abilities) are those multipliers.
+
+## Inverted Mutation
+
+**Inverted** is a rare mutation variant that can hatch instead of a normal chicken:
+
+- **Hatch chance: 0.5%** — from any egg, no exceptions recorded.
+- **Stat boosts** on top of the normal stat line:
+
+| Stat | Boost |
+| --- | --- |
+| HP | +15% |
+| ATK | +15% |
+| SPD | +5% |
+| PWR | +5% |
+
+- **Fusion rules** involving Inverted chickens:
+  - Main chicken + Inverted chicken: **50% success chance** when both are the same tier — and the chance drops the further apart their tiers are.
+  - Inverted + Inverted: **100% success** — the result is always Inverted.
+
+This pairs nicely with the UFO Invasion event: getting low-rarity Inverted chicks abducted can upgrade their rarity — see the [Events guide](/docs/guides/events).
+
+:::info Data Source
+
+All numbers on this page were collected directly from community testing, not from public web research.
+
+:::
