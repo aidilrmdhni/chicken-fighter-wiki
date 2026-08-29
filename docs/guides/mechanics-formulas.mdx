@@ -23,19 +23,28 @@ On top of the base stats, **gene points** (earned from events like UFO Invasion)
 
 ```text
 Gene Multiplier = 1 + (Gene Points × 0.015)
-Adjusted HP     = 100 × Gene Multiplier
-Adjusted ATK    = 10  × Gene Multiplier
+Reference HP    = 100 × Gene Multiplier   (also called Adjusted HP)
+Reference ATK   = 10  × Gene Multiplier   (also called Adjusted ATK)
 ```
 
-The hard cap is **31 gene points**, i.e. a Gene Multiplier of **1.465** — up to **+46.5%** HP and ATK. How many of those points a chicken can actually hold depends on its rarity, as shown below.
+The hard cap is **31 gene points**, i.e. a Gene Multiplier of **1.465** — up to **+46.5%** HP and ATK. At that cap, the reference stats are **146.5 HP** and **14.65 ATK**. How many of those points a chicken can actually hold depends on its rarity, as shown below.
 
-When comparing chickens measured at different gene counts, the dataset normalizes stats with:
+### Base Multiplier
+
+Every chicken also carries a hidden **Base Multiplier** that scales its stats on top of everything above. To measure it, the dataset **divides** a chicken's **visible stat** by the matching **reference stat** (the gene-adjusted stat at 31 genes):
 
 ```text
-Base Multiplier = (Visible Stat + Adjusted Stat) / Reference Stat at 31 genes
+Base Multiplier = Visible Stat ÷ Reference Stat (the Adjusted Stat at 31 genes)
 ```
 
-In other words: take a chicken's visible stat, add its gene-adjusted stat, and scale the result against the reference stat of a fully-gen'd (31-point) chicken to estimate the hidden base multiplier.
+Worked examples from the dataset, using the reference HP of 146.5:
+
+| Chicken | Visible HP | Calculation | Base Multiplier |
+| --- | --- | --- | --- |
+| Reaper Rooster | 195 | 195 ÷ 146.5 | 1.331x (≈ 1.3x) |
+| Golden Goose | 179 | 179 ÷ 146.5 | 1.222x |
+
+In other words: measure what the chicken actually shows, then divide by the fixed 31-gene reference stat to get its hidden multiplier.
 
 ## Gene Point Cap per Rarity
 

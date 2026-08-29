@@ -1,0 +1,28 @@
+---
+title: Egg Farming Chains
+description: Community-tested farming chains for all 11 eggs in Grow A Chicken Fighter — the best laying chicken for each egg and its rate.
+sidebar_position: 4
+---
+
+import EggFarmingCards from '@site/src/components/EggFarmingCards';
+import eggsData from '@site/src/data/eggs-farming-guide.json';
+
+# Egg Farming Chains 🥚
+
+Once you own a chicken, it periodically **lays eggs** — and chaining "chicken lays an egg → the egg hatches a chicken → that chicken lays the next egg" is how you keep producing rare eggs without relying on shop luck. This page collects the community-tested chain for each of the **{eggsData.length} farmable eggs**, together with the best laying chicken for the job and its rate.
+
+How to read each chain:
+
+- Steps alternate between **eggs** (🥚) and **chickens** (🐔): hatch the egg, keep the resulting chicken, and it will lay the next egg in the chain.
+- **👑 Best Farmer** — the chicken with the fastest, most reliable laying rate for that egg.
+- **📈 Best Rate** — the chance per egg and how often the chicken lays.
+
+<EggFarmingCards eggs={eggsData} />
+
+## Data Notes
+
+- All entries are shown exactly as recorded in `src/data/eggs-farming-guide.json` ({eggsData.length} entries, verified through community data collection).
+- A step listing two options separated by a slash (e.g. **"Classic Rooster / Viking Rooster"**) means either chicken works for that step.
+- The Ordnance Egg chain contains an **"(AFK farm)"** step — Commando Rooster lays Ordnance Eggs while you are away, so no action is needed there.
+- Percentages and laying intervals are community-measured and may shift with game updates.
+- For the full list of which chicken lays which egg (and drop sources), see the [Characters page](/docs/characters).
